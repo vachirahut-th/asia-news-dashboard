@@ -1,5 +1,93 @@
 [
   {
+    "title": "These are the most active investors in Southeast Asia’s startups",
+    "link": "https://www.techinasia.com/top-venture-capital-southeast-asia",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-28 09:00"
+  },
+  {
+    "title": "Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production",
+    "link": "https://www.digitimes.com/news/a20261127PD209/lithium-production-cobalt-materials-gallium.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-28 07:20"
+  },
+  {
+    "title": "PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth",
+    "link": "https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-28 07:20"
+  },
+  {
+    "title": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
+    "link": "https://www.digitimes.com/news/a20261127VL214/ai-server-capacity-manufacturing-regulation-nvidia-taiwan.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-28 07:20"
+  },
+  {
+    "title": "Samsung, SK Hynix pursue different DRAM designs",
+    "link": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-28 07:19"
+  },
+  {
+    "title": "Samsung hesitates to take on Nvidia in robot chips",
+    "link": "https://www.digitimes.com/news/a20261127VL217/samsung-robot-chips-nvidia-demand.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-28 07:19"
+  },
+  {
+    "title": "LG AI Research targets data and model bottlenecks in smart manufacturing",
+    "link": "https://www.digitimes.com/news/a20261126PD233/data-lg-adoption-manufacturing-materials.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-28 07:18"
+  },
+  {
+    "title": "GenAI fails to spur upgrades as smartphone shipments face 2027 decline",
+    "link": "https://www.digitimes.com/news/a20261127PD206/shipments-2027-2026-genai-sales.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-28 07:18"
+  },
+  {
+    "title": "Alpha Networks to ship 1.6T switches in small volumes in December",
+    "link": "https://www.digitimes.com/news/a20261127PD205/alpha-networks-shipments-2026-revenue-data-center.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-28 07:18"
+  },
+  {
+    "title": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
+    "link": "https://www.scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-11-28 07:00"
+  },
+  {
+    "title": "20 largest exits in SEA",
+    "link": "https://www.techinasia.com/20-largest-exits-sea",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-28 07:00"
+  },
+  {
     "title": "Verizon in talks to buy US fiber operator Fidium for $6b",
     "link": "https://www.techinasia.com/fcc-plans-2027-auction-5g-spectrum",
     "source": "Tech in Asia",
@@ -512,6 +600,14 @@
     "published_at": "2026-11-27 02:03"
   },
   {
+    "title": "Who’s investing in India’s fintech startups?",
+    "link": "https://www.techinasia.com/whos-investing-indias-fintech-startups",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-27 02:00"
+  },
+  {
     "title": "India’s Ripik banks $14m to put AI on the assembly line",
     "link": "https://www.techinasia.com/ai-assembly-line-ripik-revs-14m-raise",
     "source": "Tech in Asia",
@@ -536,12 +632,28 @@
     "published_at": "2026-11-27 02:00"
   },
   {
+    "title": "Shein struggles to regain traction in India with Reliance",
+    "link": "https://www.techinasia.com/shein-ipo-valuation-may-fall-below-30b-investor-target-report",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-27 01:58"
+  },
+  {
     "title": "Live commerce’s next growth wave will be won on trust, not traffic",
     "link": "https://e27.co/live-commerces-next-growth-wave-will-be-won-on-trust-not-traffic-20261123/",
     "source": "e27 (Startups)",
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-11-27 01:30"
+  },
+  {
+    "title": "Jensen Huang’s back, but the chips are still down for SEA",
+    "link": "https://www.techinasia.com/jensen-huangs-chips-sea",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-27 01:00"
   },
   {
     "title": "Beauty defies consumers’ spending slowdown as China’s brands look to expand globally",
@@ -4686,117 +4798,5 @@
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-11-17 13:30"
-  },
-  {
-    "title": "US chip curbs on China put Southeast Asia in a bind",
-    "link": "https://www.techinasia.com/chip-curbs-china-put-southeast-asia-bind",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-17 13:14"
-  },
-  {
-    "title": "Alphabet-backed Isomorphic Labs raises $5b series C",
-    "link": "https://www.techinasia.com/zuckerberg-backed-biohubs-ai-biology-effort-hits-1-8b",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-17 12:40"
-  },
-  {
-    "title": "Baidu, Xiaomi CEOs warn of growing gap between AI hype and returns",
-    "link": "https://www.scmp.com/tech/big-tech/article/3374774/baidu-xiaomi-ceos-warn-growing-gap-between-ai-hype-and-returns",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-17 12:30"
-  },
-  {
-    "title": "Mapping the firms leaving a mark in China’s fintech race",
-    "link": "https://www.techinasia.com/visual-story/mapping-chinas-notable-fintech-players",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-17 11:00"
-  },
-  {
-    "title": "Iterative’s pivot is an uncomfortable verdict on Southeast Asia’s place in the AI race",
-    "link": "https://e27.co/iteratives-pivot-is-an-uncomfortable-verdict-on-southeast-asias-place-in-the-ai-race-20261117/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-17 10:46"
-  },
-  {
-    "title": "JD.com misses profit expectations amid China’s consumer slowdown",
-    "link": "https://www.scmp.com/tech/big-tech/article/3374767/jdcom-misses-profit-expectations-amid-chinas-consumer-slowdown",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-17 10:39"
-  },
-  {
-    "title": "Hong Kong property market can absorb rate increases better than before: analysts",
-    "link": "https://www.scmp.com/business/banking-finance/article/3374762/hong-kong-property-market-can-absorb-rate-increases-better-analysts",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-17 10:34"
-  },
-  {
-    "title": "HKTDC brings over 370 startups and global IP leaders to Hong Kong this week",
-    "link": "https://e27.co/hktdc-brings-over-370-startups-and-global-ip-leaders-to-hong-kong-this-week-20261117/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-17 10:31"
-  },
-  {
-    "title": "30 AI firms top US$10B valuations as DeepSeek, Moonshot crack top 10",
-    "link": "https://www.digitimes.com/news/a20261117PD244/market-deepseek-revenue-openai-anthropic.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-17 10:04"
-  },
-  {
-    "title": "Ecosystem Roundup: US puts SEA’s chip hubs on licence after Nvidia-Megaspeed scandal",
-    "link": "https://e27.co/ecosystem-roundup-us-puts-seas-chip-hubs-on-licence-after-nvidia-megaspeed-scandal-20261117/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-17 10:01"
-  },
-  {
-    "title": "Silicon Motion accelerates AI infrastructure with Nvidia DPU and Aspeed BMC",
-    "link": "https://www.digitimes.com/news/a20261117PD240/silicon-motion-2026-bmc-infrastructure-aspeed.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-17 09:56"
-  },
-  {
-    "title": "Chinese AI firms tap US models as chip restrictions tighten",
-    "link": "https://www.techinasia.com/openai-revenue-climbs-10b-costs-remain-high",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-17 09:52"
-  },
-  {
-    "title": "Star Fusion Group integrates semiconductor, energy, and AI businesses",
-    "link": "https://www.digitimes.com/news/a20261117PD202/business-revenue-softstar-entertainment-taiwan-mask.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-17 09:38"
-  },
-  {
-    "title": "HSBC sells $300m of Oracle AI data center loan at discount",
-    "link": "https://www.techinasia.com/oracle-jumps-7-q1-beat-cloud-growth",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-17 09:22"
   }
 ]
