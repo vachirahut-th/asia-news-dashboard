@@ -1,5 +1,21 @@
 [
   {
+    "title": "When AI writes your CV and AI screens it, who gets hired?",
+    "link": "https://e27.co/when-ai-writes-your-cv-and-ai-screens-it-who-gets-hired-20261116/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-29 01:00"
+  },
+  {
+    "title": "The hidden alliances between Southeast Asia’s VCs, uncovered",
+    "link": "https://www.techinasia.com/visual-story/dynamics-southeast-asias-coinvestment-alliance-vc-landscape",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-29 00:00"
+  },
+  {
     "title": "These are the most active investors in Southeast Asia’s startups",
     "link": "https://www.techinasia.com/top-venture-capital-southeast-asia",
     "source": "Tech in Asia",
@@ -48,6 +64,14 @@
     "published_at": "2026-11-28 07:19"
   },
   {
+    "title": "Jingcai eyes gradual 2027 recovery with Zero Code smart displays",
+    "link": "https://www.digitimes.com/news/a20261127PD204/2027-recovery-demand-equipment-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-28 07:18"
+  },
+  {
     "title": "LG AI Research targets data and model bottlenecks in smart manufacturing",
     "link": "https://www.digitimes.com/news/a20261126PD233/data-lg-adoption-manufacturing-materials.html",
     "source": "Digitimes (Tech/Semicon)",
@@ -70,6 +94,14 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-11-28 07:18"
+  },
+  {
+    "title": "Wellysun accelerates transformation, targets AI liquid cooling, NPO, autonomous systems",
+    "link": "https://www.digitimes.com/news/a20261127PD202/liquid-cooling-revenue-communications-shipments-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-28 07:17"
   },
   {
     "title": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
@@ -574,6 +606,14 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-11-27 02:58"
+  },
+  {
+    "title": "84 million GDDR7 chips at stake: Nvidia's RTX Pro 5500 China cancellations test Samsung, SK Hynix",
+    "link": "https://www.digitimes.com/news/a20261126PD213/nvidia-rtx-sk-hynix-samsung-chips.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-27 02:57"
   },
   {
     "title": "Tencent Cloud explores AI tie-up with HK food giant Maxim’s",
@@ -4758,45 +4798,5 @@
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-11-18 00:13"
-  },
-  {
-    "title": "Hong Kong begins shift towards fully digitalised share market in 5-year transition plan",
-    "link": "https://www.scmp.com/business/markets/article/3374744/hong-kong-begins-shift-towards-fully-digitalised-share-market-5-year-transition-plan",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-17 23:00"
-  },
-  {
-    "title": "Musk backs Jensen Huang, but Tesla trails Big Tech peers in petition signatures",
-    "link": "https://www.digitimes.com/news/a20261117VL220/tesla-nvidia-tsmc-jensen-huang-bytedance.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-17 16:05"
-  },
-  {
-    "title": "99 Group founder Darius Cheung to step down as CEO, names successor",
-    "link": "https://www.techinasia.com/prosus-h1-core-profit-nearly-doubles-to-423m",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-17 15:57"
-  },
-  {
-    "title": "Lai Sun to spin off part of Hong Kong Plaza in Shanghai to repay US$315m loan",
-    "link": "https://www.scmp.com/business/article/3374790/lai-sun-spin-part-hong-kong-plaza-shanghai-repay-us315m-loan",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-17 14:20"
-  },
-  {
-    "title": "What to watch for in Nvidia’s first earnings report since Jensen Huang resigned",
-    "link": "https://www.scmp.com/tech/article/3374710/what-watch-nvidias-first-earnings-report-jensen-huang-resigned",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-17 13:30"
   }
 ]
