@@ -1,5 +1,253 @@
 [
   {
+    "title": "Cars24 unveils 32 AI tools, replaces Salesforce, Zendesk",
+    "link": "https://www.techinasia.com/indian-ai-platform-convozen-expands-into-middle-east",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 06:42"
+  },
+  {
+    "title": "Micron warns of tighter DRAM supply in 2027 and 2028",
+    "link": "https://www.digitimes.com/news/a20261130VL208/micron-dram-capacity-2027.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-30 06:36"
+  },
+  {
+    "title": "Vibe revenue: Rocket.new’s collapse is a warning Southeast Asia’s AI investors cannot ignore",
+    "link": "https://e27.co/vibe-revenue-rocket-news-collapse-is-a-warning-southeast-asias-ai-investors-cannot-ignore-20261130/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 06:05"
+  },
+  {
+    "title": "As Hong Kong’s Central rents rise, firms eye Kowloon business districts for space",
+    "link": "https://www.scmp.com/business/article/3376226/hong-kongs-central-rents-rise-firms-eye-kowloon-business-districts-space",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-11-30 06:00"
+  },
+  {
+    "title": "US chipmaker Lam Research, SG agency partner on photonics",
+    "link": "https://www.techinasia.com/samsung-approval-ship-chip-tools-china-2026",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 05:51"
+  },
+  {
+    "title": "Samsung eyes 2027 factory trials for its first humanoid robot",
+    "link": "https://www.digitimes.com/news/a20261130VL211/samsung-humanoid-robot-production-2027.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-30 05:44"
+  },
+  {
+    "title": "China seeks to boost stable bank funding, vows to guard against financial ‘blow-ups’",
+    "link": "https://www.scmp.com/economy/china-economy/article/3376253/chinas-pboc-bolsters-long-term-bank-funding-vows-guard-against-financial-blow-ups",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-11-30 05:35"
+  },
+  {
+    "title": "Top contributors of 2026: 32 voices on why judgement still matters in the age of AI",
+    "link": "https://e27.co/top-contributors-of-2026-32-voices-on-why-judgement-still-matters-in-the-age-of-ai-20261130/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 05:31"
+  },
+  {
+    "title": "AI-related job postings rise to 3.2% in Malaysia: Jobstreet",
+    "link": "https://www.techinasia.com/a16z-seeks-south-korean-chip-robotics-partnerships",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 05:10"
+  },
+  {
+    "title": "Prosus, Khazanah arm back Singapore VC eyeing $100m AI fund",
+    "link": "https://www.techinasia.com/cornerstone-leads-5m-series-marketing-automation-firm",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 04:50"
+  },
+  {
+    "title": "Canon to re-enter ArF lithography market as semiconductor equipment demand rises",
+    "link": "https://www.digitimes.com/news/a20261130PD205/canon-arf-equipment-semiconductors-demand.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-30 04:43"
+  },
+  {
+    "title": "SEA tech funding beyond Singapore more than doubles: report",
+    "link": "https://www.techinasia.com/singapore-dominates-seas-93b-ai-funding",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 04:42"
+  },
+  {
+    "title": "Samsung says AI SSD demand exceeds expectations",
+    "link": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-30 04:33"
+  },
+  {
+    "title": "Receipts for robots: Oracle’s bid to make Asia trust a thousand AI agents",
+    "link": "https://e27.co/receipts-for-robots-oracles-bid-to-make-asia-trust-a-thousand-ai-agents-20261130/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 04:31"
+  },
+  {
+    "title": "Analysis: Toyota Industries' 90% market share makes it an AI expansion bottleneck",
+    "link": "https://www.digitimes.com/news/a20261130PD214/expansion-toyota-industries-demand-fiberglass-cloth-price.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-30 04:25"
+  },
+  {
+    "title": "Why Multiable Is the Best Transport Management System for Wholesale and Distribution in Singapore",
+    "link": "https://e27.co/transport-management-system-wholesale-distribution-singapore-20261130/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 04:17"
+  },
+  {
+    "title": "Jensen Huang's comeback didn't close the case: Congress turns to Nvidia's lawyer, Commerce over Megaspeed",
+    "link": "https://www.digitimes.com/news/a20261130VL207/nvidia-jensen-huang-chips-governance.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-30 04:13"
+  },
+  {
+    "title": "Nvidia's Jensen Huang removed from GTC speaker list as he faces US lawmakers' questions",
+    "link": "https://www.digitimes.com/news/a20261130VL210/nvidia-gtc-ceo-jensen-huang-chips.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-30 04:11"
+  },
+  {
+    "title": "Beijing’s unprecedented tone on stocks excites investors with hopes of state buyer support",
+    "link": "https://www.scmp.com/business/china-business/article/3376237/beijings-unprecedented-tone-stocks-excites-investors-hopes-state-buyer-support",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-11-30 04:01"
+  },
+  {
+    "title": "How Hong Kong helps multigenerational families create a structured family office for the future",
+    "link": "https://www.scmp.com/presented/business/topics/growing-family-offices-hong-kong/article/3375188/how-hong-kong-helps-multigenerational-families-create-structured-family-office-future",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-11-30 04:00"
+  },
+  {
+    "title": "Nvidia's Southeast Asia AI server freeze cuts China's GPU rental route, rewrites who gets its chips",
+    "link": "https://www.digitimes.com/news/a20261130VL206/nvidia-chips-asia-shipping-licensing.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-11-30 04:00"
+  },
+  {
+    "title": "Jeju Semiconductor buys into Hanoi’s chip ambitions with a US$19.5M bet on memory back-end",
+    "link": "https://e27.co/jeju-semiconductor-buys-into-hanois-chip-ambitions-with-a-us19-5m-bet-on-memory-back-end-20261130/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 03:51"
+  },
+  {
+    "title": "State Council statement on market support",
+    "link": "https://www.scmp.com/plus/business/markets/article/3376230/state-council-statement-market-support",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-11-30 03:29"
+  },
+  {
+    "title": "A platform that simplifies cross-border living and immigration",
+    "link": "https://www.techinasia.com/platform-simplifies-crossborder-living-immigration",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 03:00"
+  },
+  {
+    "title": "The rise of the AI-enabled SME: Rethinking growth, people and the economics of scale",
+    "link": "https://e27.co/the-rise-of-the-ai-enabled-sme-rethinking-growth-people-and-the-economics-of-scale-20261129/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 03:00"
+  },
+  {
+    "title": "AI can rank my campaigns. It cannot defend the budget",
+    "link": "https://e27.co/ai-can-rank-my-campaigns-it-cannot-defend-the-budget-20261129/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 03:00"
+  },
+  {
+    "title": "SK Telecom to roll out standalone 5G for robots, factories",
+    "link": "https://www.techinasia.com/sk-telecom-advances-chip-factory-digital-twins-with-nvidia",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 02:58"
+  },
+  {
+    "title": "Why Macau’s gaming tycoon Lawrence Ho bets big on longevity industry",
+    "link": "https://www.scmp.com/business/companies/article/3376118/why-macaus-gaming-tycoon-lawrence-ho-bets-big-longevity-industry",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-11-30 02:00"
+  },
+  {
+    "title": "Who’s investing in India’s education startups?",
+    "link": "https://www.techinasia.com/whos-investing-indias-education-startups",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 02:00"
+  },
+  {
+    "title": "The future is easier to see than tomorrow: A year-end reflection on geopolitics, AI and the need to think deeply",
+    "link": "https://e27.co/the-future-is-easier-to-see-than-tomorrow-a-year-end-reflection-on-geopolitics-ai-and-the-need-to-think-deeply-20261128/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-11-30 02:00"
+  },
+  {
+    "title": "Northern Metropolis to boost housing supply, success relies on university towns",
+    "link": "https://www.scmp.com/business/article/3376199/northern-metropolis-boost-housing-supply-success-relies-university-towns",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-11-30 00:00"
+  },
+  {
     "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
     "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
     "source": "SCMP - Economy",
@@ -4550,253 +4798,5 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-11-18 09:07"
-  },
-  {
-    "title": "These are the most active investors in Singapore’s startups",
-    "link": "https://www.techinasia.com/active-investors-singapores-startups",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 09:00"
-  },
-  {
-    "title": "Foxconn deepens Nvidia ties across next-gen GPU, networking platforms",
-    "link": "https://www.digitimes.com/news/a20261118PD249/foxconn-nvidia-gpu-manufacturing-shipments.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-18 08:58"
-  },
-  {
-    "title": "Nvidia leadership change could open doors for rival AI chipmakers",
-    "link": "https://www.digitimes.com/news/a20261118VL225/nvidia-amd-chips-ceo-google.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-18 08:58"
-  },
-  {
-    "title": "US chip rules favor American data centers in Singapore",
-    "link": "https://www.techinasia.com/chip-rules-favor-american-data-centers-singapore",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 08:57"
-  },
-  {
-    "title": "AI to lead 2027 smartphone upgrades as market slows",
-    "link": "https://www.digitimes.com/news/a20261118PD204/2027-hardware-2026-price-market.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-18 08:55"
-  },
-  {
-    "title": "Samsung reportedly plans two humanoid robots for CES 2027",
-    "link": "https://www.digitimes.com/news/a20261118VL222/samsung-ces-2027-manufacturing-design.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-18 08:55"
-  },
-  {
-    "title": "Cheques, bans and bell-ringing: 50 Asian AI companies that defined 2026",
-    "link": "https://e27.co/cheques-bans-and-bell-ringing-50-asian-ai-companies-that-defined-2026-20261118/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 08:51"
-  },
-  {
-    "title": "DIGITIMES Insight: AI servers adopt TLVR and VPD, raising capacitor demands",
-    "link": "https://www.digitimes.com/news/a20261118PD225/ai-server-tlvr-gpu-capacitor.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-18 08:49"
-  },
-  {
-    "title": "Indian AI firm Neysa adds AMD chips to its cloud platform",
-    "link": "https://www.techinasia.com/major-tech-firms-pledge-billions-for-indian-ai-initiatives",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 08:09"
-  },
-  {
-    "title": "China can become biotech powerhouse with more basic research, JPMorgan says",
-    "link": "https://www.scmp.com/business/china-business/article/3374854/china-still-has-catching-do-become-biotech-powerhouse-jpmorgan-says",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-18 08:00"
-  },
-  {
-    "title": "Cohere partners with S Korean startup Upstage on AI platform",
-    "link": "https://www.techinasia.com/s-korea-removes-naver-ncsoft-teams-from-sovereign-ai-model-race",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 07:49"
-  },
-  {
-    "title": "Grab, Weixin Pay report surge in Chinese visitor transactions",
-    "link": "https://www.techinasia.com/grab-adds-sap-concur-integration-business-expenses",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 07:34"
-  },
-  {
-    "title": "Singapore’s Botsync takes its Physical AI pitch to the US with US$11M in fresh funding",
-    "link": "https://e27.co/singapores-botsync-takes-its-physical-ai-pitch-to-the-us-with-us11m-in-fresh-funding-20261118/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 06:23"
-  },
-  {
-    "title": "UOB explores A*STAR’s AI tool for ASEAN markets",
-    "link": "https://www.techinasia.com/microsoft-launches-ai-quickstart-programme-smes-singapore",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 06:17"
-  },
-  {
-    "title": "Yicura BioMed eyes IPO as CEO says Hong Kong biotech scene needs more patient capital",
-    "link": "https://www.scmp.com/business/companies/article/3374843/yicura-biomed-eyes-ipo-ceo-says-hong-kong-biotech-scene-needs-more-patient-capital",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-18 06:00"
-  },
-  {
-    "title": "AI slop as a business and climate hazard, and a chance to lead",
-    "link": "https://e27.co/ai-slop-as-a-business-and-climate-hazard-and-a-chance-to-lead-20261111/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 06:00"
-  },
-  {
-    "title": "CATL, BYD chairs outline electrification and overseas localization strategies at APEC",
-    "link": "https://www.digitimes.com/news/a20261118PD230/byd-production-catl-technology-development.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-18 05:58"
-  },
-  {
-    "title": "MAS announces AI push to fight scams, test agent payments",
-    "link": "https://www.techinasia.com/ripple-taps-singapore-sandbox-test-rlusd-trade-finance",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 05:49"
-  },
-  {
-    "title": "Microsoft unveils AI models for coding, cybersecurity",
-    "link": "https://www.techinasia.com/microsoft-ai-accurate-doctors-300-cases",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 05:46"
-  },
-  {
-    "title": "Apple reportedly nears long-term DRAM deal with Samsung",
-    "link": "https://www.digitimes.com/news/a20261118VL213/apple-dram-samsung-price-2027.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-18 05:41"
-  },
-  {
-    "title": "Nvidia, SPIL sign multibillion-dollar deal to triple advanced packaging capacity by 2029",
-    "link": "https://www.digitimes.com/news/a20261118PD239/nvidia-spil-packaging-capacity.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-18 05:34"
-  },
-  {
-    "title": "Singapore fintechs are pouring money into AI. The returns are not keeping up",
-    "link": "https://e27.co/singapore-fintechs-are-pouring-money-into-ai-the-returns-are-not-keeping-up-20261118/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 05:12"
-  },
-  {
-    "title": "Coatue, Thrive in talks to lead Ramp’s $1b funding round",
-    "link": "https://www.techinasia.com/pwc-ramps-up-crypto-services-after-us-stablecoin-law",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 05:02"
-  },
-  {
-    "title": "Shorting Chinese stocks seen as second-most crowded trade, survey of fund managers finds",
-    "link": "https://www.scmp.com/business/china-business/article/3374837/shorting-chinese-stocks-seen-second-most-crowded-trade-survey-fund-managers-finds",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-18 05:00"
-  },
-  {
-    "title": "AI makes video production faster. The real test is how teams handle feedback",
-    "link": "https://e27.co/ai-makes-video-production-faster-the-real-test-is-how-teams-handle-feedback-20261111/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 05:00"
-  },
-  {
-    "title": "High performing teams don’t avoid conflict. They know how to lead through it",
-    "link": "https://e27.co/high-performing-teams-dont-avoid-conflict-they-know-how-to-lead-through-it-20261111/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 05:00"
-  },
-  {
-    "title": "Microsoft, Salesforce deepen AI partnership with Copilotforce",
-    "link": "https://www.techinasia.com/salesforce-anthropic-expand-claudeforce-partnership",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 04:59"
-  },
-  {
-    "title": "Solana Foundation takes majority stake in Malaysia-based CoinGecko",
-    "link": "https://www.techinasia.com/straitsx-to-launch-xsgd-xusd-stablecoins-on-solana-in-2026",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 04:58"
-  },
-  {
-    "title": "Woori Bank taps Nium for remittances across 20 corridors",
-    "link": "https://www.techinasia.com/indonesian-bank-taps-wise-international-transfers",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 04:43"
-  },
-  {
-    "title": "Osome reports 84% rise in Singapore deep-tech startups",
-    "link": "https://www.techinasia.com/3-biggest-mistakes-founders-business-finance-tool",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-18 04:41"
-  },
-  {
-    "title": "India faces test of customer confidence as it challenges Southeast Asia in chip packaging",
-    "link": "https://www.digitimes.com/news/a20261117VL222/india-packaging-equipment-manufacturing-osat.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-18 04:38"
   }
 ]
