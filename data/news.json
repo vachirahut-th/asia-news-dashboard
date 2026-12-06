@@ -1,5 +1,85 @@
 [
   {
+    "title": "Amid live music, talk show boom in China, shopping centres attempt to cash in",
+    "link": "https://www.scmp.com/business/china-business/article/3376839/amid-live-music-talk-show-boom-china-shopping-centres-attempt-cash",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-06 00:00"
+  },
+  {
+    "title": "A cheat sheet of M&As in Southeast Asia",
+    "link": "https://www.techinasia.com/visual-story/cheat-sheet-mas-southeast-asia",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-06 00:00"
+  },
+  {
+    "title": "South Korea's record chip exports mask growing risks in China",
+    "link": "https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 22:53"
+  },
+  {
+    "title": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them",
+    "link": "https://www.digitimes.com/news/a20261204VL212/huawei-ascend-chips-deepseek-revenue.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 22:53"
+  },
+  {
+    "title": "Quantum computers could break RSA by 2035; the bigger threat is a \"trust apocalypse\"",
+    "link": "https://www.digitimes.com/news/a20261204PD218/quantum-data-manufacturing-materials-finance.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 22:52"
+  },
+  {
+    "title": "DIGITIMES Insight: OCP's new AI data center spec opens an 800VDC and liquid-cooling window for Taiwan",
+    "link": "https://www.digitimes.com/news/a20261203PD228/data-center-taiwan-digitimes-data-2027.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 17:47"
+  },
+  {
+    "title": "Tech Forum 2027: AI industry's inconvenient truth &mdash; one company's revenue is another's cost",
+    "link": "https://www.digitimes.com/news/a20261203VL219/2026-cost-revenue-2027-demand.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 17:46"
+  },
+  {
+    "title": "TiMotion opens Vietnam plant, targets 2Q27 mass production",
+    "link": "https://www.digitimes.com/news/a20261204PD221/production-plant-capacity-manufacturing-supply-chain.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 17:41"
+  },
+  {
+    "title": "Tech Forum 2027: Memory price hikes disrupt notebook growth; recovery may take 5 years",
+    "link": "https://www.digitimes.com/news/a20261202PD237/notebooks-shipments-manufacturing-memory-price-2027.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 16:46"
+  },
+  {
+    "title": "Tech Forum 2027: Laser shortages for AI optics could last until 2029",
+    "link": "https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 16:45"
+  },
+  {
     "title": "Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says",
     "link": "https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html",
     "source": "Digitimes (Tech/Semicon)",
@@ -4718,85 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-11-23 08:02"
-  },
-  {
-    "title": "As brain-computer interface boom enters next phase, China pushes to shape global standards",
-    "link": "https://www.scmp.com/business/china-business/article/3375442/brain-computer-interface-boom-enters-next-phase-china-pushes-shape-global-standards",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-23 08:00"
-  },
-  {
-    "title": "Embodied AI robot maker Changzhou Microintelligence lowers target in renewed Hong Kong IPO",
-    "link": "https://www.scmp.com/business/banking-finance/article/3375449/embodied-ai-robot-maker-changzhou-microintelligence-lowers-target-renewed-hong-kong-ipo",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-23 07:06"
-  },
-  {
-    "title": "Ex-Inditex veterans launch accessible pattern software",
-    "link": "https://www.techinasia.com/exinditex-veterans-launch-accessible-pattern-software",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-23 07:00"
-  },
-  {
-    "title": "Series SEA: Who’s investing in the region’s education startups?",
-    "link": "https://www.techinasia.com/top-sea-investors-education",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-23 07:00"
-  },
-  {
-    "title": "VinFast’s 2,500-strong R&D team bets on software-defined cars and a 2027 robotaxi debut",
-    "link": "https://e27.co/vinfasts-2500-strong-rd-team-bets-on-software-defined-cars-and-a-2027-robotaxi-debut-20261123/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-23 06:10"
-  },
-  {
-    "title": "BYD pledges to fight EU sales ban in infringement battle with Jaguar Land Rover",
-    "link": "https://www.scmp.com/business/china-business/article/3375437/byd-pledges-fight-eu-sales-ban-infringement-battle-jaguar-land-rover",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-23 06:00"
-  },
-  {
-    "title": "AI stock rout puts Taiwan's tech supply chain on alert, prompting government scrutiny of capital flows",
-    "link": "https://www.digitimes.com/news/a20261123PD224/taiwan-government-moea-stock-market-industrial-supply-chain.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-23 05:58"
-  },
-  {
-    "title": "Canadia Impact Fund and Plug and Play APAC turn a shared cheque into a Cambodian startup pact",
-    "link": "https://e27.co/canadia-impact-fund-and-plug-and-play-apac-turn-a-shared-cheque-into-a-cambodian-startup-pact-20261123/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-23 05:55"
-  },
-  {
-    "title": "Trump-Xi talks set human guardrails for military AI",
-    "link": "https://www.digitimes.com/news/a20261123PD223/military-donald-trump-xi-jinping-chips-shenzhen.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-23 05:48"
-  },
-  {
-    "title": "Why Hong Kong’s Fine Art Asia fair has moved to Shenzhen after 20 years",
-    "link": "https://www.scmp.com/lifestyle/arts/article/3375426/why-hong-kongs-fine-art-asia-fair-has-moved-shenzhen-after-20-years",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-23 05:17"
   }
 ]
