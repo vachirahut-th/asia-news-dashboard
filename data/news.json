@@ -1,5 +1,69 @@
 [
   {
+    "title": "Meet the 50 top-funded startups and tech companies in Japan",
+    "link": "https://www.techinasia.com/top-funded-startups-tech-companies-japan",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-06 09:00"
+  },
+  {
+    "title": "Can Hong Kong’s industrial owners avoid losses as property values keep falling?",
+    "link": "https://www.scmp.com/business/article/3376842/can-hong-kongs-industrial-owners-avoid-losses-property-values-keep-falling",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-06 08:00"
+  },
+  {
+    "title": "50 rising startups in Japan",
+    "link": "https://www.techinasia.com/50-rising-startups-japan",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-06 07:00"
+  },
+  {
+    "title": "Hong Kong hosts global pension forum to show MPF, which has gained worldwide recognition",
+    "link": "https://www.scmp.com/business/banking-finance/article/3376956/hong-kong-hosts-global-pension-forum-show-mpf-which-has-gained-worldwide-recognition",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-06 06:00"
+  },
+  {
+    "title": "Foreign VC flows in SEA: Who’s staying and who’s leaving?",
+    "link": "https://www.techinasia.com/visual-story/foreign-vc-flows-sea-staying-leaving",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-06 04:00"
+  },
+  {
+    "title": "OpenAI, Anthropic move up encryption upgrade to 2027",
+    "link": "https://www.techinasia.com/anthropic-launches-ai-tools-review-approve-github-code",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-06 03:04"
+  },
+  {
+    "title": "TSMC commits another $100b to US chip operations",
+    "link": "https://www.techinasia.com/tsmc-doubles-tool-spending-forecast-ai",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-06 02:51"
+  },
+  {
+    "title": "A cheat sheet of M&As in Japan",
+    "link": "https://www.techinasia.com/visual-story/cheat-sheet-mas-japan",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-06 02:00"
+  },
+  {
     "title": "Amid live music, talk show boom in China, shopping centres attempt to cash in",
     "link": "https://www.scmp.com/business/china-business/article/3376839/amid-live-music-talk-show-boom-china-shopping-centres-attempt-cash",
     "source": "SCMP - Economy",
@@ -78,6 +142,30 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-05 16:45"
+  },
+  {
+    "title": "Tech Forum 2027: AI server CPU volumes set to double",
+    "link": "https://www.digitimes.com/news/a20261202VL237/2027-cpu-high-end-digitimes-forecast.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 16:44"
+  },
+  {
+    "title": "Nvidia's H200 China bids named two 'fake' OEMs",
+    "link": "https://www.digitimes.com/news/a20261206VL200/nvidia-chips-quanta-oem-alibaba.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 16:20"
+  },
+  {
+    "title": "Nvidia tracks GPUs only at Southeast Asia's small clouds, not US giants, Huang says",
+    "link": "https://www.digitimes.com/news/a20261205VL205/nvidia-asia-software-chips-data.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-05 16:05"
   },
   {
     "title": "Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says",
@@ -4710,93 +4798,5 @@
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-11-23 10:00"
-  },
-  {
-    "title": "Chinese LED giant San'an loses its GM to embezzlement probe",
-    "link": "https://www.digitimes.com/news/a20261123PD237/chairman-chongqing.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-23 09:57"
-  },
-  {
-    "title": "China stock support steadies market after AI-fuelled selling",
-    "link": "https://www.scmp.com/plus/business/markets/article/3375485/china-stock-support-steadies-market-after-ai-fuelled-selling",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-23 09:24"
-  },
-  {
-    "title": "Chip prices set to rise through 2027, driving semiconductor growth",
-    "link": "https://www.digitimes.com/news/a20261123PD231/2027-growth-demand-revenue-chips.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-23 08:59"
-  },
-  {
-    "title": "NSK and NTN finalize 2027 merger plans under dual-HQ structure",
-    "link": "https://www.digitimes.com/news/a20261123PD229/2027-merger-business-europe.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-23 08:55"
-  },
-  {
-    "title": "Ford takes key step toward US-made LFP batteries",
-    "link": "https://www.digitimes.com/news/a20261123PD227/ford-production-lithium-catl-automakers.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-23 08:45"
-  },
-  {
-    "title": "US data center firm Vertiv tests Nvidia AI infrastructure",
-    "link": "https://www.techinasia.com/zte-launches-ai-data-center-module-250kw",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-23 08:45"
-  },
-  {
-    "title": "BYD claims first mass-produced foldable steering wheel, opening doors for smart cockpit suppliers",
-    "link": "https://www.digitimes.com/news/a20261123PD225/byd-foldable-vehicle-smart-cockpit-technology.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-23 08:30"
-  },
-  {
-    "title": "Nvidia secures substrate capacity as South Korean chip startups face supply squeeze",
-    "link": "https://www.digitimes.com/news/a20261123VL210/nvidia-capacity-substrate-ai-chip-data-center.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-23 08:22"
-  },
-  {
-    "title": "SC Invest helps newcomers get started, with nearly 90% of clients new or inactive fund investors",
-    "link": "https://www.scmp.com/presented/business/banking-finance/topics/simpler-way-investing/article/3375444/sc-invest-helps-newcomers-get-started-nearly-90-clients-new-or-inactive-fund-investors",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-23 08:12"
-  },
-  {
-    "title": "China’s Zhipu said to have added GLM-5.4 to coding plan",
-    "link": "https://www.techinasia.com/zhipu-releases-open-source-ai-model-for-coding-tasks",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-23 08:04"
-  },
-  {
-    "title": "Germany’s BIT Capital takes AI funds to Hong Kong, Singapore",
-    "link": "https://www.techinasia.com/granite-asias-jixun-foo-on-where-asias-ai-edge-is-forming",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-23 08:02"
   }
 ]
