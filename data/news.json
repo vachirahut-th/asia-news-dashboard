@@ -1,5 +1,101 @@
 [
   {
+    "title": "US AI assistant startup Instinct launches standalone app",
+    "link": "https://www.techinasia.com/amd-meta-partner-on-6gw-ai-gpu-deal",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-12 09:13"
+  },
+  {
+    "title": "20 largest exits in India",
+    "link": "https://www.techinasia.com/20-largest-exits-india",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-12 09:00"
+  },
+  {
+    "title": "New York mayor’s tax-the-rich rally gives tailwind to Hong Kong’s wealth ambitions",
+    "link": "https://www.scmp.com/business/money/wealth/article/3377711/new-york-mayors-tax-rich-rally-gives-tailwind-hong-kongs-wealth-ambitions",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-12 08:00"
+  },
+  {
+    "title": "Indonesia’s top-funded tech companies in the last decade",
+    "link": "https://www.techinasia.com/visual-story/indonesias-topfunded-tech-companies-decade",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-12 07:00"
+  },
+  {
+    "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
+    "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-12 06:20"
+  },
+  {
+    "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
+    "link": "https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-12 06:20"
+  },
+  {
+    "title": "OpenAI enters China for hardware, not ChatGPT",
+    "link": "https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-12 06:19"
+  },
+  {
+    "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
+    "link": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-12 06:19"
+  },
+  {
+    "title": "Open-cell monitor panels edge up while notebook panels slip in December",
+    "link": "https://www.digitimes.com/news/a20261211VL210/monitor-lcd-panel-2026-panel-tv.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-12 06:19"
+  },
+  {
+    "title": "Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute",
+    "link": "https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-12 06:18"
+  },
+  {
+    "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+    "link": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-12 06:18"
+  },
+  {
+    "title": "Taiyo Yuden targets AI MLCC demand with new Malaysia plant slated for FY28",
+    "link": "https://www.digitimes.com/news/a20261211PD233/demand-taiyo-yuden-mlcc-plant-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-12 06:18"
+  },
+  {
     "title": "NewsLatest news from the BOT",
     "link": "https://www.bot.or.th/en/news-and-media/news.html",
     "source": "Bank of Thailand (BOT)",
@@ -504,6 +600,14 @@
     "published_at": "2026-12-11 04:57"
   },
   {
+    "title": "Mapping the startups setting the pace in Korea’s AI sector",
+    "link": "https://www.techinasia.com/visual-story/mapping-koreas-leading-ai-startups",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-11 04:00"
+  },
+  {
     "title": "Shopee, Tokopedia enter healthtech’s turf but face tough odds",
     "link": "https://www.techinasia.com/shopee-tokopedia-enter-healthtechs-turf-face-uphill-battle",
     "source": "Tech in Asia",
@@ -544,6 +648,14 @@
     "published_at": "2026-12-11 03:00"
   },
   {
+    "title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
+    "link": "https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-11 02:09"
+  },
+  {
     "title": "AI Mode now writes your customer’s shortlist. Here is the part you control",
     "link": "https://e27.co/ai-mode-now-writes-your-customers-shortlist-here-is-the-part-you-control-20261202/",
     "source": "e27 (Startups)",
@@ -552,12 +664,68 @@
     "published_at": "2026-12-11 02:00"
   },
   {
+    "title": "Hong Kong firms fear quantum hacking most, but lag global peers on defences: report",
+    "link": "https://www.scmp.com/tech/big-tech/article/3377618/hong-kong-firms-fear-quantum-hacking-most-lag-global-peers-defences-report",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-11 01:30"
+  },
+  {
+    "title": "Bybit targets quantum-resistant infrastructure by September 2027",
+    "link": "https://www.techinasia.com/north-korean-hackers-steal-crypto-worth-2b-report",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-11 01:06"
+  },
+  {
+    "title": "China quant funds get Abu Dhabi sovereign capital in diversification move",
+    "link": "https://www.scmp.com/business/china-business/article/3377661/china-quant-funds-get-abu-dhabi-sovereign-capital-diversification-move",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-11 01:00"
+  },
+  {
     "title": "Greeting cards, live captions and outreach lists: How I actually use AI in community building",
     "link": "https://e27.co/greeting-cards-live-captions-and-outreach-lists-how-i-actually-use-ai-in-community-building-20261202/",
     "source": "e27 (Startups)",
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-11 01:00"
+  },
+  {
+    "title": "Chocolate, chips, and the AI race",
+    "link": "https://www.techinasia.com/chocolate-chips-and-the-ai-race",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-11 00:30"
+  },
+  {
+    "title": "Amazon outlines AI, export, logistics push in India",
+    "link": "https://www.techinasia.com/amazon-eyes-product-data-graph-strengthen-ai-shopping-tools",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-11 00:27"
+  },
+  {
+    "title": "Blue Owl pauses $25b sale of Stack’s Asia data centers",
+    "link": "https://www.techinasia.com/huawei-launches-ai-data-center-infrastructure-stack",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-11 00:24"
+  },
+  {
+    "title": "China property developers face prolonged funding squeeze despite Beijing’s pledge",
+    "link": "https://www.scmp.com/business/china-business/article/3377574/china-property-developers-face-prolonged-funding-squeeze-despite-beijings-pledge",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-10 23:00"
   },
   {
     "title": "Analysis: Tesla's failed SpaceX merger leaves Musk facing the China question",
@@ -768,6 +936,22 @@
     "published_at": "2026-12-10 07:58"
   },
   {
+    "title": "Sour grapes or hard truths? Former Volkswagen CEO’s EV warning hits a nerve in China",
+    "link": "https://www.scmp.com/business/china-evs/article/3377452/sour-grapes-or-hard-truths-former-volkswagen-ceos-ev-warning-hits-nerve-china",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-10 07:00"
+  },
+  {
+    "title": "SpaceX rival GalaxySpace advances towards IPO lift-off amid Beijing’s commercial push",
+    "link": "https://www.scmp.com/tech/article/3377539/spacex-rival-galaxyspace-advances-towards-ipo-lift-amid-beijings-commercial-push",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-10 06:30"
+  },
+  {
     "title": "Forget humanoids: RoboSpec says the real prize in physical AI is the brain",
     "link": "https://e27.co/forget-humanoids-robospec-says-the-real-prize-in-physical-ai-is-the-brain-20261210/",
     "source": "e27 (Startups)",
@@ -798,6 +982,14 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-10 04:00"
+  },
+  {
+    "title": "Unauthorised UK ATM withdrawals from Hong Kong accounts not cyberattacks, HKMA says",
+    "link": "https://www.scmp.com/business/banking-finance/article/3377517/unauthorised-uk-atm-withdrawals-hong-kong-accounts-not-cyberattacks-hkma-says",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-10 03:58"
   },
   {
     "title": "Bitcoin needs to hold US$50,028 through CPI to turn a squeeze into a recovery",
@@ -4606,197 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-11-28 09:00"
-  },
-  {
-    "title": "Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production",
-    "link": "https://www.digitimes.com/news/a20261127PD209/lithium-production-cobalt-materials-gallium.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-28 07:20"
-  },
-  {
-    "title": "PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth",
-    "link": "https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-28 07:20"
-  },
-  {
-    "title": "Nvidia's Southeast Asia shipment freeze tests Taiwan's AI-server manufacturing hedge",
-    "link": "https://www.digitimes.com/news/a20261127VL214/ai-server-capacity-manufacturing-regulation-nvidia-taiwan.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-28 07:20"
-  },
-  {
-    "title": "Samsung, SK Hynix pursue different DRAM designs",
-    "link": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-28 07:19"
-  },
-  {
-    "title": "Samsung hesitates to take on Nvidia in robot chips",
-    "link": "https://www.digitimes.com/news/a20261127VL217/samsung-robot-chips-nvidia-demand.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-28 07:19"
-  },
-  {
-    "title": "Jingcai eyes gradual 2027 recovery with Zero Code smart displays",
-    "link": "https://www.digitimes.com/news/a20261127PD204/2027-recovery-demand-equipment-2026.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-28 07:18"
-  },
-  {
-    "title": "LG AI Research targets data and model bottlenecks in smart manufacturing",
-    "link": "https://www.digitimes.com/news/a20261126PD233/data-lg-adoption-manufacturing-materials.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-28 07:18"
-  },
-  {
-    "title": "GenAI fails to spur upgrades as smartphone shipments face 2027 decline",
-    "link": "https://www.digitimes.com/news/a20261127PD206/shipments-2027-2026-genai-sales.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-28 07:18"
-  },
-  {
-    "title": "Alpha Networks to ship 1.6T switches in small volumes in December",
-    "link": "https://www.digitimes.com/news/a20261127PD205/alpha-networks-shipments-2026-revenue-data-center.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-28 07:18"
-  },
-  {
-    "title": "Wellysun accelerates transformation, targets AI liquid cooling, NPO, autonomous systems",
-    "link": "https://www.digitimes.com/news/a20261127PD202/liquid-cooling-revenue-communications-shipments-2026.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-28 07:17"
-  },
-  {
-    "title": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
-    "link": "https://www.scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-28 07:00"
-  },
-  {
-    "title": "20 largest exits in SEA",
-    "link": "https://www.techinasia.com/20-largest-exits-sea",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-28 07:00"
-  },
-  {
-    "title": "Verizon in talks to buy US fiber operator Fidium for $6b",
-    "link": "https://www.techinasia.com/fcc-plans-2027-auction-5g-spectrum",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-28 02:45"
-  },
-  {
-    "title": "SpaceX stock gains 4.8% after Musk expands share donation plan",
-    "link": "https://www.techinasia.com/spacex-completed-60b-buy-coding-tool-cursor",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-28 02:38"
-  },
-  {
-    "title": "OpenAI countersues Apple over alleged trade secret theft",
-    "link": "https://www.techinasia.com/openai-folds-standalone-robotics-team-main-units",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-28 02:28"
-  },
-  {
-    "title": "SK Group, Panmnesia discuss CXL-based AI infrastructure",
-    "link": "https://www.techinasia.com/meta-collaborates-korean-chip-startup-cxl-ai",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-28 02:24"
-  },
-  {
-    "title": "Anthropic stock rises 11%, climbs above $83 IPO price",
-    "link": "https://www.techinasia.com/anthropic-shares-stay-ipo-price-volatile-debut",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-28 02:11"
-  },
-  {
-    "title": "Who’s investing in India’s biotech startups?",
-    "link": "https://www.techinasia.com/whos-investing-indias-biotech-startups",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-28 02:00"
-  },
-  {
-    "title": "As convenience stores face pressure, 7-Eleven set to open largest China outlet in Kunming",
-    "link": "https://www.scmp.com/business/companies/article/3376061/convenience-stores-face-pressure-7-eleven-set-open-largest-china-outlet-kunming",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-28 01:00"
-  },
-  {
-    "title": "Can you really see everything?",
-    "link": "https://www.techinasia.com/can-you-really-see-everything",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-28 00:30"
-  },
-  {
-    "title": "Mapping India’s ecommerce standouts",
-    "link": "https://www.techinasia.com/visual-story/india-ecommerce-landscape-map",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-28 00:00"
-  },
-  {
-    "title": "Tekscend sees mold supply as key hurdle for AR glasses production",
-    "link": "https://www.digitimes.com/news/a20261120VL222/nanoimprint-component-ar-glasses-production-manufacturing.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-11-27 17:36"
-  },
-  {
-    "title": "Sky’s the limit: Chinese woman pilot rises to airline captain decade after historic flight",
-    "link": "https://www.scmp.com/economy/article/3376019/skys-limit-chinese-woman-pilot-rises-airline-captain-decade-after-historic-flight",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-11-27 13:30"
-  },
-  {
-    "title": "Washington now decides who rents SEA’s GPUs, and Fitch says lenders have noticed",
-    "link": "https://e27.co/washington-now-decides-who-rents-seas-gpus-and-fitch-says-lenders-have-noticed-20261127/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-11-27 10:05"
   }
 ]
