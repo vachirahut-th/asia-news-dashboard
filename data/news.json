@@ -1,5 +1,173 @@
 [
   {
+    "title": "UMC expands capital budget to NT$138.9B to target AI with SiPh and advanced packaging",
+    "link": "https://www.digitimes.com/news/a20261217PD237/umc-siph-budget-packaging-capacity-expansion.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-17 13:17"
+  },
+  {
+    "title": "Foxconn fires workers over alleged theft of AI products, reportedly Nvidia chips",
+    "link": "https://www.digitimes.com/news/a20261217PD240/foxconn-chips-nvidia-plant-ingrasys.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-17 13:12"
+  },
+  {
+    "title": "Hong Kong Repulse Bay house nets US$29.5m gain after deal over 60 times its 1978 price",
+    "link": "https://www.scmp.com/business/article/3378470/hong-kong-luxury-home-nets-us295m-gain-after-selling-over-60-times-its-1978-price",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-17 11:00"
+  },
+  {
+    "title": "Mapping the firms leaving a mark in China’s fintech race",
+    "link": "https://www.techinasia.com/visual-story/mapping-chinas-notable-fintech-players",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-17 11:00"
+  },
+  {
+    "title": "Hong Kong pension regulator plans wide-ranging MPF fee cuts after US$13b loss",
+    "link": "https://www.scmp.com/business/money/article/3378497/hong-kong-pension-regulator-plans-wide-ranging-mpf-fee-cuts-after-us13b-loss",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-17 10:30"
+  },
+  {
+    "title": "Anthropic names Arm co-developer of standard for AI agents to operate physical devices",
+    "link": "https://www.digitimes.com/news/a20261217PR200/anthropic-arm-hardware-robot-chips.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-17 09:54"
+  },
+  {
+    "title": "Hong Kong summit focuses on social innovation, AI",
+    "link": "https://www.techinasia.com/hong-kong-strengthens-ai-push-subsidies-training",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-17 09:14"
+  },
+  {
+    "title": "Huawei and Thailand's PEA advance 450MHz smart-grid network",
+    "link": "https://www.digitimes.com/news/a20261217PD208/huawei-lte-electricity-communications.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-17 09:05"
+  },
+  {
+    "title": "20 top angel investment networks in Asia",
+    "link": "https://www.techinasia.com/20-top-angel-investment-network",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-17 09:00"
+  },
+  {
+    "title": "Mitsui Chemicals says chip material shortages could take years to ease",
+    "link": "https://www.digitimes.com/news/a20261217VL218/mitsui-chemicals-materials-investment-production-capacity-acquisition.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-17 08:59"
+  },
+  {
+    "title": "Horizon Robotics, Black Sesame say autonomous-driving chips unaffected by new US BIS rules",
+    "link": "https://www.digitimes.com/news/a20261217PD233/chips-horizon-robotics-chipmakers-automakers-production.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-17 08:53"
+  },
+  {
+    "title": "Fortune Electric transformer orders stretch to 2030 despite AI supply chain valuation correction",
+    "link": "https://www.digitimes.com/news/a20261217PD228/fortune-electric-supply-chain-2030-data-revenue.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-17 08:33"
+  },
+  {
+    "title": "Hong Kong needs further listing reforms to attract heavyweight foreign IPOs, Deloitte says",
+    "link": "https://www.scmp.com/business/companies/article/3378466/hong-kong-needs-further-listing-reforms-attract-heavyweight-foreign-ipos-deloitte-says",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-17 08:31"
+  },
+  {
+    "title": "Nearly 70% of humanoid robot shipments still go to research, demonstrations, and data collection",
+    "link": "https://www.digitimes.com/news/a20261217PD219/robot-shipments-data-production-taiwan.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-17 08:25"
+  },
+  {
+    "title": "Singapore startup Estha adds local AI tools for Macs",
+    "link": "https://www.techinasia.com/sg-ai-startup-estha-launches-private-agents-mac",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-17 07:26"
+  },
+  {
+    "title": "Amazon Pay India CEO resigns, no successor named yet",
+    "link": "https://www.techinasia.com/meet-indian-founder-meta-bets-finally-crack-whatsapp",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-17 07:14"
+  },
+  {
+    "title": "Bringing local legal intelligence to insurance claims",
+    "link": "https://www.techinasia.com/bringing-local-legal-intelligence-insurance-claims",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-17 07:00"
+  },
+  {
+    "title": "The Philippines’ top tech firms by funding in the last decade",
+    "link": "https://www.techinasia.com/visual-story/philippines-top-tech-firms-funding-decade",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-17 07:00"
+  },
+  {
+    "title": "NUS to open first China startup outpost in Shenzhen",
+    "link": "https://www.techinasia.com/nus-enterprise-nusx-adds-ai-tool",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-17 06:50"
+  },
+  {
+    "title": "China’s Geely Holding explores 2 Volvo factory deals to widen global footprint",
+    "link": "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-17 06:04"
+  },
+  {
+    "title": "AI drives office demand in China’s tech hubs – but only in certain districts",
+    "link": "https://www.scmp.com/business/article/3378415/ai-drives-office-demand-chinas-tech-hubs-only-certain-districts",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-17 05:00"
+  },
+  {
     "title": "Bitcoin is down 49.6% year-to-date. Why did it still beat Oracle, ServiceNow, Intuit and Boston Scientific?",
     "link": "https://e27.co/bitcoin-is-down-49-6-year-to-date-why-did-it-still-beat-oracle-servicenow-intuit-and-boston-scientific-20261217/",
     "source": "e27 (Startups)",
@@ -4630,173 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-04 01:00"
-  },
-  {
-    "title": "Can Maya bank on an IPO in 2027?",
-    "link": "https://www.techinasia.com/can-maya-bank-on-an-ipo-in-2027",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-04 00:30"
-  },
-  {
-    "title": "Google releases MedGemma 2, open AI model for clinical apps",
-    "link": "https://www.techinasia.com/googleorg-grants-23m-indian-ai-diseasescreening-app",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-04 00:16"
-  },
-  {
-    "title": "Jensen Huang says Nvidia halted chip supplies to Megaspeed",
-    "link": "https://www.techinasia.com/nvidia-halts-server-shipments-sea-curbs",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-04 00:07"
-  },
-  {
-    "title": "Intel to release faster Arc Pro B65 Super GPU for AI",
-    "link": "https://www.techinasia.com/intel-sees-168b-q3-revenue-ai-demand-grows",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-04 00:04"
-  },
-  {
-    "title": "Global firms eager to list in Hong Kong, viewing it as a stand-alone fundraising hub",
-    "link": "https://www.scmp.com/business/banking-finance/article/3376221/global-firms-eager-list-hong-kong-viewing-it-stand-alone-fundraising-hub",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-04 00:00"
-  },
-  {
-    "title": "Mapping SEA’s leading cleantech players",
-    "link": "https://www.techinasia.com/visual-story/mapping-sea-cleantech",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-04 00:00"
-  },
-  {
-    "title": "Vietnam’s VNG weighs US IPO to raise at least $300m",
-    "link": "https://www.techinasia.com/vngs-financial-health-5-charts",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-03 23:56"
-  },
-  {
-    "title": "Anthropic plans India AI lab for public services in 2027",
-    "link": "https://www.techinasia.com/anthropics-afterparty-sea-invited",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-03 23:49"
-  },
-  {
-    "title": "Morgan Stanley cuts Hong Kong home price growth forecast as headwinds rise",
-    "link": "https://www.scmp.com/business/article/3376758/morgan-stanley-cuts-hong-kong-home-price-growth-forecast-headwinds-rise",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-03 23:00"
-  },
-  {
-    "title": "Tech Forum 2027: When every PC becomes an AI PC, what is left to sell?",
-    "link": "https://www.digitimes.com/news/a20261202VL227/pc-2027-ai-pc-growth-hardware.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-03 16:50"
-  },
-  {
-    "title": "Tech Forum 2027: US, Chinese robotaxi leaders adopt four strategies to accelerate expansion across the Middle East, Europe and Asia",
-    "link": "https://www.digitimes.com/news/a20261202PD221/robotaxi-autonomous-driving-expansion-europe-middle-east.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-03 16:25"
-  },
-  {
-    "title": "AMD's new chief scientist says AI must learn to see, act; will be used in war",
-    "link": "https://www.digitimes.com/news/a20261203VL227/amd-military.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-03 16:15"
-  },
-  {
-    "title": "Beijing moves to break humanoid robots' data silos",
-    "link": "https://www.digitimes.com/news/a20261203VL209/beijing-data-it-2028-2026.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-03 16:10"
-  },
-  {
-    "title": "RTP Global leads $3.5m seed in AI agent startup Isomorph",
-    "link": "https://www.techinasia.com/google-ceo-ai-investment-key-growth",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-03 12:00"
-  },
-  {
-    "title": "Young Hongkongers need to save HK$1 million for ‘sense of security’, study finds",
-    "link": "https://www.scmp.com/business/money/wealth/article/3376743/young-hongkongers-need-save-hk1-million-feel-secure-study-finds",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-03 11:00"
-  },
-  {
-    "title": "25 rising startups in Thailand",
-    "link": "https://www.techinasia.com/50-rising-startups-thailand",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-03 11:00"
-  },
-  {
-    "title": "HKEX weighs 15½-hour trading day amid turf war over Nasdaq’s nearly round-the-clock plan",
-    "link": "https://www.scmp.com/business/markets/article/3376740/hkex-weighs-15-1/2-hour-trading-day-amid-turf-war-over-nasdaqs-nearly-round-clock-plan",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-03 10:02"
-  },
-  {
-    "title": "Nanya moves beyond DRAM with 3D IC plant after record November",
-    "link": "https://www.digitimes.com/news/a20261203PD239/revenue-nanya-technology-plant-dram-3d-ic.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-03 09:45"
-  },
-  {
-    "title": "Meta expands AI disclosure rules to realistic images",
-    "link": "https://www.techinasia.com/meta-openai-nvidia-may-face-tougher-us-oversight",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-03 09:41"
-  },
-  {
-    "title": "HSBC taps Hang Seng’s Laura Cao for new AI chief role as it expands Hong Kong tech hub",
-    "link": "https://www.scmp.com/business/banking-finance/article/3376729/hsbc-taps-hang-sengs-laura-cao-new-ai-chief-role-it-expands-hong-kong-tech-hub",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-03 09:30"
-  },
-  {
-    "title": "Samsung Display said to be sole OLED supplier for Apple's 13-inch iPad Air",
-    "link": "https://www.digitimes.com/news/a20261203VL229/apple-sdc-ipad-air-supplier-boe.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-03 09:29"
   }
 ]
