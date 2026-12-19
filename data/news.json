@@ -1,5 +1,37 @@
 [
   {
+    "title": "Foxconn interview, part 3: can Taiwan become quantum's TSMC?",
+    "link": "https://www.digitimes.com/news/a20261214PD210/taiwan-investment-materials-hardware.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 16:47"
+  },
+  {
+    "title": "Japan's chip materials suppliers boost capacity for AI packaging",
+    "link": "https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 16:25"
+  },
+  {
+    "title": "Apple teams up with Micron on US-made memory in a supply chain move with double significance",
+    "link": "https://www.digitimes.com/news/a20261218PD236/apple-micron-supply-chain-partnership-5g.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 16:10"
+  },
+  {
+    "title": "Nvidia-backed Ubitus added to US Entity List, clouding Japan-funded Blackwell project",
+    "link": "https://www.digitimes.com/news/a20261219VL202.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 16:05"
+  },
+  {
     "title": "Mapping the key players in China’s ecommerce arena",
     "link": "https://www.techinasia.com/visual-story/mapping-chinas-ecommerce-standouts",
     "source": "Tech in Asia",
@@ -168,6 +200,14 @@
     "published_at": "2026-12-19 02:00"
   },
   {
+    "title": "A moo-ving investment",
+    "link": "https://www.techinasia.com/a-moo-ving-investment",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 00:30"
+  },
+  {
     "title": "Beyond billions in subsidies: Can Apple, Micron break America's dependence on Asian-made memory?",
     "link": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html",
     "source": "Digitimes (Tech/Semicon)",
@@ -214,6 +254,14 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-19 00:17"
+  },
+  {
+    "title": "Mapping India’s leading health startups",
+    "link": "https://www.techinasia.com/visual-story/india-health-landscape-map",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 00:00"
   },
   {
     "title": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
@@ -4750,53 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-07 07:34"
-  },
-  {
-    "title": "Chinese apparel brand Tanboer seeks US$78 million in long-awaited Hong Kong IPO",
-    "link": "https://www.scmp.com/business/markets/article/3377098/chinese-apparel-brand-tanboer-seeks-us78-million-long-awaited-hong-kong-ipo",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 06:33"
-  },
-  {
-    "title": "Aspire launches AI-powered procurement platform in Singapore",
-    "link": "https://www.techinasia.com/singapore-fintech-firm-aspire-expands-into-us-startup-finance",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 05:49"
-  },
-  {
-    "title": "From answers to actions: AI Hay raises fresh funds to build agentic AI for Vietnamese users",
-    "link": "https://e27.co/from-answers-to-actions-ai-hay-raises-fresh-funds-to-build-agentic-ai-for-vietnamese-users-20261207/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 05:46"
-  },
-  {
-    "title": "Samsung reportedly nears US$15 billion deal for cooling equipment maker Modexus",
-    "link": "https://www.digitimes.com/news/a20261207VL217/samsung-equipment-cooling-data-center-production.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 05:43"
-  },
-  {
-    "title": "OECD tells Vietnam: open services to foreign capital if you want AI to stick",
-    "link": "https://e27.co/oecd-tells-vietnam-open-services-to-foreign-capital-if-you-want-ai-to-stick-20261207/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 05:24"
-  },
-  {
-    "title": "Aveva targets semiconductor chemicals and decarbonization with simulation software",
-    "link": "https://www.digitimes.com/news/a20261204PD232/software-taiwan-design-demand-carbon-emissions.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 04:39"
   }
 ]
