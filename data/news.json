@@ -1,5 +1,149 @@
 [
   {
+    "title": "Indian VC Blume Ventures closes $260m 5th fund",
+    "link": "https://www.techinasia.com/peak-xv-backs-indian-wealthtech-powerup-money-in-12m-round",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 04:10"
+  },
+  {
+    "title": "Microsoft speeds post-quantum push to 2027 after NSA alert",
+    "link": "https://www.techinasia.com/microsoft-365-outage-disrupts-outlook-teams-regions",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 03:55"
+  },
+  {
+    "title": "Google launches Gemini Helium for coding, high-volume tasks",
+    "link": "https://www.techinasia.com/google-rolls-gemini-ai-image-tools-nano-banana-3",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 03:38"
+  },
+  {
+    "title": "US targets Taiwan's AI server trade in sweeping export crackdown",
+    "link": "https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 03:25"
+  },
+  {
+    "title": "Red Hat launches free post-quantum encryption risk check",
+    "link": "https://www.techinasia.com/ibm-commits-5b-secure-opensource-software-ai",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 03:15"
+  },
+  {
+    "title": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
+    "link": "https://www.scmp.com/business/article/3378649/evergrande-agile-pag-digs-deep-gold-distressed-property-sector",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-19 03:00"
+  },
+  {
+    "title": "OpenAI adds live video, screen sharing to ChatGPT voice",
+    "link": "https://www.techinasia.com/openai-rolls-skydive-voice-controls-chatgpt-pro-users",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 02:58"
+  },
+  {
+    "title": "Micron shares drop 7.5% as it warns of softer chip demand",
+    "link": "https://www.techinasia.com/micron-breaks-ground-93b-japan-memory-expansion",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 02:48"
+  },
+  {
+    "title": "Riyadh-based DCO projects digital economy to reach $32t in 2027",
+    "link": "https://www.techinasia.com/sea-digital-economy-top-1t-2035-report",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 02:35"
+  },
+  {
+    "title": "US adds Taiwanese firms and Megaspeed's Indonesian arm to Entity List after Senate hearing",
+    "link": "https://www.digitimes.com/news/a20261219VL200/entity-list-taiwan-nvidia-cloud-ubitus.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 02:31"
+  },
+  {
+    "title": "GM to buy Brazil factory, invest $247m in expansion",
+    "link": "https://www.techinasia.com/gm-scales-back-ev-plans-after-us-regulatory-changes-ceo-says",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 02:23"
+  },
+  {
+    "title": "Beyond billions in subsidies: Can Apple, Micron break America's dependence on Asian-made memory?",
+    "link": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 00:22"
+  },
+  {
+    "title": "When AI's memory outgrows the GPU: The hidden opportunity behind Micron's US$13 billion SSD business",
+    "link": "https://www.digitimes.com/news/a20261218VL221/micron-efficiency-ssd-business-nand.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 00:22"
+  },
+  {
+    "title": "Huawei eyes over 2 million AI chips in 2027 despite production constraints",
+    "link": "https://www.digitimes.com/news/a20261218VL226/huawei-2027-production-chips-capacity.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 00:21"
+  },
+  {
+    "title": "Samsung freezes pay for 600 executives as memory costs soar",
+    "link": "https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 00:18"
+  },
+  {
+    "title": "Europe turns to electronic waste to challenge China's critical mineral dominance, but processing remains a bottleneck",
+    "link": "https://www.digitimes.com/news/a20261216VL216/europe-materials-industrial-manufacturing-recycling.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 00:17"
+  },
+  {
+    "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
+    "link": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 00:17"
+  },
+  {
+    "title": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
+    "link": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-18 23:00"
+  },
+  {
     "title": "DIGITIMES Insight: Smart cockpits evolve into personal AI agents as ecosystem integration becomes key",
     "link": "https://www.digitimes.com/news/a20261216PD219/smart-cockpit-ai-agent-automotive-2030.html",
     "source": "Digitimes (Tech/Semicon)",
@@ -4654,149 +4798,5 @@
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-12-07 02:44"
-  },
-  {
-    "title": "US robotics startup Contoro expands into South Korea, Asia",
-    "link": "https://www.techinasia.com/coupang-invests-84m-in-ai-startups-robotics",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 02:35"
-  },
-  {
-    "title": "US NSA weighs security clearances for AI cryptography research",
-    "link": "https://www.techinasia.com/us-agency-launches-military-ai-tools-powered-by-google",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 02:20"
-  },
-  {
-    "title": "Indian investment app Trackk raises $8m from Z47, Lightspeed",
-    "link": "https://www.techinasia.com/lightspeed-leads-32m-indian-stock-trading-app-trackk",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 02:13"
-  },
-  {
-    "title": "Dumpling shop Yuen Kee Food opens 3% higher on Hong Kong debut",
-    "link": "https://www.scmp.com/business/companies/article/3377053/dumpling-shop-yuen-kee-food-opens-3-higher-hong-kong-debut",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 02:00"
-  },
-  {
-    "title": "When your first big client starts running your startup",
-    "link": "https://e27.co/when-your-first-big-client-starts-running-your-startup-20261202/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 02:00"
-  },
-  {
-    "title": "Overseas expansion puts supply chain resilience, business agility and trust to the test",
-    "link": "https://www.scmp.com/presented/business/topics/moving-cash-across-markets/article/3376572/overseas-expansion-puts-supply-chain-resilience-business-agility-and-trust-test",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 01:00"
-  },
-  {
-    "title": "When a customer brings ChatGPT’s answer to your support desk",
-    "link": "https://e27.co/when-a-customer-brings-chatgpts-answer-to-your-support-desk-20261129/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 01:00"
-  },
-  {
-    "title": "Betting on the Long Game",
-    "link": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3376396/betting-long-game",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-06 21:00"
-  },
-  {
-    "title": "Meet the 50 top-funded startups and tech companies in Japan",
-    "link": "https://www.techinasia.com/top-funded-startups-tech-companies-japan",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-06 09:00"
-  },
-  {
-    "title": "Can Hong Kong’s industrial owners avoid losses as property values keep falling?",
-    "link": "https://www.scmp.com/business/article/3376842/can-hong-kongs-industrial-owners-avoid-losses-property-values-keep-falling",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-06 08:00"
-  },
-  {
-    "title": "50 rising startups in Japan",
-    "link": "https://www.techinasia.com/50-rising-startups-japan",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-06 07:00"
-  },
-  {
-    "title": "Hong Kong hosts global pension forum to show MPF, which has gained worldwide recognition",
-    "link": "https://www.scmp.com/business/banking-finance/article/3376956/hong-kong-hosts-global-pension-forum-show-mpf-which-has-gained-worldwide-recognition",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-06 06:00"
-  },
-  {
-    "title": "Foreign VC flows in SEA: Who’s staying and who’s leaving?",
-    "link": "https://www.techinasia.com/visual-story/foreign-vc-flows-sea-staying-leaving",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-06 04:00"
-  },
-  {
-    "title": "OpenAI, Anthropic move up encryption upgrade to 2027",
-    "link": "https://www.techinasia.com/anthropic-launches-ai-tools-review-approve-github-code",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-06 03:04"
-  },
-  {
-    "title": "TSMC commits another $100b to US chip operations",
-    "link": "https://www.techinasia.com/tsmc-doubles-tool-spending-forecast-ai",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-06 02:51"
-  },
-  {
-    "title": "A cheat sheet of M&As in Japan",
-    "link": "https://www.techinasia.com/visual-story/cheat-sheet-mas-japan",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-06 02:00"
-  },
-  {
-    "title": "Amid live music, talk show boom in China, shopping centres attempt to cash in",
-    "link": "https://www.scmp.com/business/china-business/article/3376839/amid-live-music-talk-show-boom-china-shopping-centres-attempt-cash",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-06 00:00"
-  },
-  {
-    "title": "A cheat sheet of M&As in Southeast Asia",
-    "link": "https://www.techinasia.com/visual-story/cheat-sheet-mas-southeast-asia",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-06 00:00"
   }
 ]
