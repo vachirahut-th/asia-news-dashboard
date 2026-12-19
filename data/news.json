@@ -1,5 +1,77 @@
 [
   {
+    "title": "Mapping the key players in China’s ecommerce arena",
+    "link": "https://www.techinasia.com/visual-story/mapping-chinas-ecommerce-standouts",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 11:00"
+  },
+  {
+    "title": "These are the most active investors in Indonesia’s startups",
+    "link": "https://www.techinasia.com/active-investors-indonesias-startups",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 09:00"
+  },
+  {
+    "title": "China’s blingiest car? Zeekr turns heads with diamond-studded US$200,000 minivan",
+    "link": "https://www.scmp.com/business/china-business/article/3378655/chinas-blingiest-car-zeekr-turns-heads-diamond-studded-us200000-minivan",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-19 08:00"
+  },
+  {
+    "title": "Israel’s top-funded tech companies in the last decade",
+    "link": "https://www.techinasia.com/visual-story/israels-topfunded-tech-companies-decade",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 07:00"
+  },
+  {
+    "title": "Foxconn interview, part 2: Ion traps offer lower cooling barriers as global quantum firms accelerate commercialization",
+    "link": "https://www.digitimes.com/news/a20261214PD235/foxconn-ion-cooling-quantum-computing-technology.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-19 05:47"
+  },
+  {
+    "title": "Anthropic tops $2t market value ahead of Nasdaq-100 entry",
+    "link": "https://www.techinasia.com/anthropic-shares-rebound-11-volatile-ipo-week",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 04:57"
+  },
+  {
+    "title": "Kakao, Naver shares fall over 7% on AI assistant ad fears",
+    "link": "https://www.techinasia.com/naver-kakao-roll-ai-agents-core-growth-slows",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 04:45"
+  },
+  {
+    "title": "Kraken parent Payward to let firms sell share tokens without IPO",
+    "link": "https://www.techinasia.com/nasdaq-invests-100m-kraken-parent-tokenized-stocks",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 04:35"
+  },
+  {
+    "title": "Broadcom outpaces Nvidia’s Q3 growth on custom AI chips: source",
+    "link": "https://www.techinasia.com/nvidia-pauses-china-shipments-exportcompliant-ai-chips",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 04:23"
+  },
+  {
     "title": "Indian VC Blume Ventures closes $260m 5th fund",
     "link": "https://www.techinasia.com/peak-xv-backs-indian-wealthtech-powerup-money-in-12m-round",
     "source": "Tech in Asia",
@@ -86,6 +158,14 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-19 02:23"
+  },
+  {
+    "title": "These funds have not invested in Singapore in the past year",
+    "link": "https://www.techinasia.com/funds-invested-singapore-year",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-19 02:00"
   },
   {
     "title": "Beyond billions in subsidies: Can Apple, Micron break America's dependence on Asian-made memory?",
@@ -408,6 +488,46 @@
     "published_at": "2026-12-18 06:53"
   },
   {
+    "title": "AI reshapes telecom networks with rising traffic and low-latency demands",
+    "link": "https://www.digitimes.com/news/a20261218PD220/telecom-mobile-development-5g-ai-applications.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-18 06:45"
+  },
+  {
+    "title": "Four US states launch lawsuit against frontier model makers over AI safety",
+    "link": "https://www.digitimes.com/news/a20261218VL219/lawsuit-development-openai-cybersecurity-anthropic.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-18 06:40"
+  },
+  {
+    "title": "Micron's memory paradox: Why more factories may not end the DRAM shortage",
+    "link": "https://www.digitimes.com/news/a20261218VL216/micron-dram-manufacturing-capacity-technology.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-18 06:17"
+  },
+  {
+    "title": "Micron's US$172 billion bet on a memory market that no longer plays by old rules",
+    "link": "https://www.digitimes.com/news/a20261218VL211/micron-market-demand-earnings-data.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-18 06:06"
+  },
+  {
+    "title": "Samsung says KV cache demand could rise 150% a year",
+    "link": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-18 05:46"
+  },
+  {
     "title": "Hong Kong banks add overseas QR payments through UnionPay",
     "link": "https://www.techinasia.com/indonesia-china-launch-crossborder-qr-payments-alipay",
     "source": "Tech in Asia",
@@ -422,6 +542,22 @@
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-12-18 05:00"
+  },
+  {
+    "title": "Samsung Electro-Mechanics, LG Innotek bet US$7.3 billion on AI chip substrates",
+    "link": "https://www.digitimes.com/news/a20261218VL217/semco-lg-innotek-substrate-production-capacity.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-18 04:45"
+  },
+  {
+    "title": "Alibaba's AI model service revenue run rate tops CNY30 billion on HappyWan launch",
+    "link": "https://www.digitimes.com/news/a20261218VL202/alibaba-revenue-launch-qwen-2027.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-18 04:29"
   },
   {
     "title": "Singapore VC Antares Ventures forms energy advisory council",
@@ -4662,141 +4798,5 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-07 04:39"
-  },
-  {
-    "title": "LGES halts global production after cyberattack; restart unclear",
-    "link": "https://www.digitimes.com/news/a20261207PD218/lges-production-revenue-business-worldwide.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 04:37"
-  },
-  {
-    "title": "Samsung Display revives Apple's stranded microLED fab with Ams Osram stake",
-    "link": "https://www.digitimes.com/news/a20261207VL210/sdc-microled-fab-apple-technology.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 04:20"
-  },
-  {
-    "title": "OmniVision's push into AI lasers faces Shanghai regulator inquiry over US$1.27 billion acquisition of loss-making Casela",
-    "link": "https://www.digitimes.com/news/a20261207VL214/omnivision-technologies-laser-chips-acquisition-cmos.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 04:03"
-  },
-  {
-    "title": "Intel begins mass-producing 9x-mask-area AI packages with HBM cleared",
-    "link": "https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 04:02"
-  },
-  {
-    "title": "China to showcase progress on its C919, C929 models at Zhuhai air show",
-    "link": "https://www.scmp.com/economy/china-economy/article/3376884/china-showcase-progress-its-c919-c929-models-zhuhai-air-show",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 04:00"
-  },
-  {
-    "title": "Why Legacy Planning Should Begin Now, Not Later",
-    "link": "https://www.scmp.com/presented/business/topics/why-legacy-planning-begins-now/article/3376685/why-legacy-planning-should-begin-now-not-later",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 04:00"
-  },
-  {
-    "title": "One Causeway Bay brings offices, dining and lifestyle together on the harbourfront",
-    "link": "https://www.scmp.com/native/business/topics/where-work-meets-hospitality/article/3376545/one-causeway-bay-brings-offices-dining-and-lifestyle-together-harbourfront",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 04:00"
-  },
-  {
-    "title": "Less is more: Zepto bets big on fewer but pricier goods",
-    "link": "https://www.techinasia.com/zepto-bets-big-pricier-goods",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 04:00"
-  },
-  {
-    "title": "Singapore’s building efficiency gap isn’t about technology, it’s about financing",
-    "link": "https://e27.co/singapore-s-building-efficiency-gap-isnt-about-technology-it-s-about-financing-20261104/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 04:00"
-  },
-  {
-    "title": "SK Hynix scraps plan for Solidigm's US$45 billion chip plant in New York",
-    "link": "https://www.digitimes.com/news/a20261207VL215/sk-hynix-plant-solidigm-nand-subsidiary.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 03:59"
-  },
-  {
-    "title": "LG Electronics reportedly weighs TV manufacturing partnership with BOE as LCD costs rise",
-    "link": "https://www.digitimes.com/news/a20261207VL218/lg-electronics-boe-tv-manufacturing-lcd.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 03:44"
-  },
-  {
-    "title": "S Korean AI chip startup Panmnesia names new product chief",
-    "link": "https://www.techinasia.com/intel-korea-teams-chip-startup-panmnesia-ai-memory",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 03:28"
-  },
-  {
-    "title": "From trade to capital: UAE and China open a new chapter together",
-    "link": "https://www.scmp.com/native/business/banking-finance/topics/uae-china-trade-capital/article/3376376/trade-capital-uae-and-china-open-new-chapter-together",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 03:00"
-  },
-  {
-    "title": "Ex-BCG consultants automate internal staff feedback",
-    "link": "https://www.techinasia.com/exbcg-consultants-automate-internal-staff-feedback",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 03:00"
-  },
-  {
-    "title": "Learning AI and making money from AI are two different games",
-    "link": "https://e27.co/learning-ai-and-making-money-from-ai-are-two-different-games-20261202/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 03:00"
-  },
-  {
-    "title": "SG Bolttech taps ex-Allianz executive for global expansion",
-    "link": "https://www.techinasia.com/moneyhero-management-sought-chairs-ouster-ceo-pick",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 02:58"
-  },
-  {
-    "title": "NYSE and Nasdaq kick off Asian time-zone trading, adding pressure on Hong Kong",
-    "link": "https://www.scmp.com/business/markets/article/3377023/nyse-and-nasdaq-kick-asian-time-zone-trading-adding-pressure-hong-kong",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 02:44"
   }
 ]
