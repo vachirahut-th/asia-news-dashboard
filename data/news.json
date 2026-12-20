@@ -1,5 +1,85 @@
 [
   {
+    "title": "China’s Horizon Robotics expands chip licensing business",
+    "link": "https://www.techinasia.com/volkswagen-horizon-robotics-team-ai-driving-china",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-20 02:11"
+  },
+  {
+    "title": "How Hong Kong’s building cost crunch is forcing a rethink of industrial property projects",
+    "link": "https://www.scmp.com/business/article/3378501/how-hong-kongs-building-cost-crunch-forcing-rethink-industrial-property-projects",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-20 02:00"
+  },
+  {
+    "title": "These funds have not invested in Indonesia in the past year",
+    "link": "https://www.techinasia.com/funds-invested-indonesia-year",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-20 02:00"
+  },
+  {
+    "title": "Tencent partners with Hong Kong agency for AI skills training",
+    "link": "https://www.techinasia.com/tencent-cloud-malayan-united-industries-explore-ai-tieup",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-20 01:58"
+  },
+  {
+    "title": "India’s PhysicsWallah buys 30% stake in College Vidya operator",
+    "link": "https://www.techinasia.com/lightspeed-cuts-india-fund-target-300m350m",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-20 01:45"
+  },
+  {
+    "title": "US AI startup Cognition plans sales expansion in Israel",
+    "link": "https://www.techinasia.com/us-ai-startup-cognition-enters-japan-for-asia-debut",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-20 01:30"
+  },
+  {
+    "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
+    "link": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-20 00:43"
+  },
+  {
+    "title": "Zhen Ding chair says AI demand remains firm, US curbs have limited PCB impact",
+    "link": "https://www.digitimes.com/news/a20261218PD237/zhen-ding-pcb-demand-market-development.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-20 00:43"
+  },
+  {
+    "title": "Rebellions taps Taiwan supply chain for global sovereign AI push",
+    "link": "https://www.digitimes.com/news/a20261218PD214/government-ai-chip-startup-expansion-manufacturing.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-20 00:40"
+  },
+  {
+    "title": "India’s funding round sizes over the past 5 years",
+    "link": "https://www.techinasia.com/visual-story/indias-funding-sizes-5-years",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-20 00:00"
+  },
+  {
     "title": "Foxconn interview, part 3: can Taiwan become quantum's TSMC?",
     "link": "https://www.digitimes.com/news/a20261214PD210/taiwan-investment-materials-hardware.html",
     "source": "Digitimes (Tech/Semicon)",
@@ -4718,85 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-07 09:32"
-  },
-  {
-    "title": "Sinbon invests NT$4.5B in Tongluo Science Park plant for semiconductor equipment",
-    "link": "https://www.digitimes.com/news/a20261207PD235/sinbon-plant-equipment-production-capacity.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 09:20"
-  },
-  {
-    "title": "AI’s cybersecurity concerns just keep on growing",
-    "link": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 09:10"
-  },
-  {
-    "title": "NTU Singapore, Cornell develop carbon removal software",
-    "link": "https://www.techinasia.com/uob-ntu-launch-deeptech-innovation-hub-targeting-90-startups",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 09:02"
-  },
-  {
-    "title": "Meet the 15 top-funded startups and tech companies in Vietnam",
-    "link": "https://www.techinasia.com/meet-15-topfunded-startups-tech-companies-vietnam",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 09:00"
-  },
-  {
-    "title": "Google launches free data center training program in Thailand",
-    "link": "https://www.techinasia.com/google-rolls-faster-gemini-4-hydrogen-coding-agents",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 08:51"
-  },
-  {
-    "title": "LG Energy Solution restarts 7 plants after cyberattack",
-    "link": "https://www.techinasia.com/lg-energy-solution-inks-1-4b-battery-supply-deal-with-mercedes-benz",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 08:40"
-  },
-  {
-    "title": "China property stocks rally on Politburo pledge to stabilise housing market",
-    "link": "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 08:33"
-  },
-  {
-    "title": "Papaya raises US$3M to teach its restaurant POS to catch the till thief",
-    "link": "https://e27.co/papaya-raises-us3m-to-teach-its-restaurant-pos-to-catch-the-till-thief-20261207/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 08:19"
-  },
-  {
-    "title": "Chinese funds slash valuations of Hong Kong stocks suspended by watchdog",
-    "link": "https://www.scmp.com/business/markets/article/3377116/chinese-funds-slash-valuations-hong-kong-stocks-suspended-watchdog",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 08:00"
-  },
-  {
-    "title": "Bitcoin reclaims US$46,000 while volume drops 52.15%: A rally built on what?",
-    "link": "https://e27.co/bitcoin-reclaims-us46000-while-volume-drops-52-15-a-rally-built-on-what-20261207/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 07:34"
   }
 ]
