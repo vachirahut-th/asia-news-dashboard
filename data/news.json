@@ -1,5 +1,61 @@
 [
   {
+    "title": "What does Trump's 'made in China' remark expose about US chip export policy?",
+    "link": "https://www.digitimes.com/news/a20261220VL201/policy-chips-taiwan-donald-trump-entity-list.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-20 09:27"
+  },
+  {
+    "title": "These are the most active investors in China’s startups",
+    "link": "https://www.techinasia.com/active-investors-chinas-startups",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-20 09:00"
+  },
+  {
+    "title": "JAC recalls over 25,000 Huawei-backed Maextro luxury EVs over brake pedal flaw",
+    "link": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-20 08:31"
+  },
+  {
+    "title": "Chinese own over half of South Korea’s foreign-held homes. Where are they settling down?",
+    "link": "https://www.scmp.com/economy/policy/article/3378334/chinese-own-over-half-south-koreas-foreign-held-homes-where-are-they-settling-down",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-20 08:00"
+  },
+  {
+    "title": "Malaysia’s highest-funded tech companies in the last decade",
+    "link": "https://www.techinasia.com/visual-story/malaysias-highestfunded-tech-companies-decade",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-20 07:00"
+  },
+  {
+    "title": "Southeast Asian investors looking to cash in on Hong Kong property: RealVantage",
+    "link": "https://www.scmp.com/business/money/article/3378673/southeast-asian-investors-looking-cash-hong-kong-property-realvantage",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-20 06:00"
+  },
+  {
+    "title": "Japan’s startup funding, as explained in charts",
+    "link": "https://www.techinasia.com/visual-story/capital-japan-japans-funding-landscape",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-20 04:00"
+  },
+  {
     "title": "China’s Horizon Robotics expands chip licensing business",
     "link": "https://www.techinasia.com/volkswagen-horizon-robotics-team-ai-driving-china",
     "source": "Tech in Asia",
@@ -4742,61 +4798,5 @@
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-12-07 11:00"
-  },
-  {
-    "title": "Adata expects DRAM supply to remain short throughout 2027, NAND to recover in 2Q27",
-    "link": "https://www.digitimes.com/news/a20261207PD237/adata-dram-nand-flash-revenue-2027.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 10:58"
-  },
-  {
-    "title": "Global notebook shipment forecast, 2027 and beyond",
-    "link": "https://www.digitimes.com/news/a20261207RS400/notebooks-shipments-forecast-2027.html?chid=2",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 10:43"
-  },
-  {
-    "title": "Thunes, S Korean payments firm Hecto team up on remittances",
-    "link": "https://www.techinasia.com/unionpay-singapores-thunes-expand-instant-china-payouts",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 10:17"
-  },
-  {
-    "title": "SG software firm AI Account launches AI Bookkeeping in 2 markets",
-    "link": "https://www.techinasia.com/ledgerowls-seed-funding-fuels-deeper-push-australia",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 10:10"
-  },
-  {
-    "title": "Asia-Pacific likely to see more sports, athleisure brands’ expansion in 2027, CBRE says",
-    "link": "https://www.scmp.com/business/article/3376968/asia-pacific-likely-see-more-sports-athleisure-brands-expansion-2027-cbre-says",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 10:00"
-  },
-  {
-    "title": "Indian health VC HealthKois secure $80m first close",
-    "link": "https://www.techinasia.com/bcg-india-pharma-pe-vc-funding-rose-21x-5-years",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 09:50"
-  },
-  {
-    "title": "XTransfer, Standard Chartered partner on cross-border payments",
-    "link": "https://www.techinasia.com/brazilian-payments-firm-ebanx-expands-asia",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-07 09:32"
   }
 ]
