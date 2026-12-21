@@ -1,5 +1,173 @@
 [
   {
+    "title": "Taiwan robotics alliance pushes common modules as fragmented supply chain slows commercialization",
+    "link": "https://www.digitimes.com/news/a20261221PD202/taiwan-component-commercial-technology-development.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-21 03:43"
+  },
+  {
+    "title": "Samsung, SK Hynix face shortage of Japanese chip equipment parts",
+    "link": "https://www.digitimes.com/news/a20261218VL227/samsung-equipment-sk-hynix-production-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-21 03:25"
+  },
+  {
+    "title": "India says two chip materials makers have committed to local manufacturing",
+    "link": "https://www.digitimes.com/news/a20261221VL205/materials-manufacturing-government-plant-semicon.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-21 03:10"
+  },
+  {
+    "title": "A QR tag, a stranger and seven seconds: Inside myresQR’s decade-long bet on India’s crash victims",
+    "link": "https://e27.co/a-qr-tag-a-stranger-and-seven-seconds-inside-myresqrs-decade-long-bet-on-indias-crash-victims-20261221/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 03:02"
+  },
+  {
+    "title": "Don’t throw AI slop grenades",
+    "link": "https://e27.co/dont-throw-ai-slop-grenades-20261217/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 03:00"
+  },
+  {
+    "title": "Samsung set to retake DRAM lead as China's CXMT gains ground",
+    "link": "https://www.digitimes.com/news/a20261221VL210/samsung-dram-cxmt-revenue-sk-hynix.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-21 02:54"
+  },
+  {
+    "title": "Athemaster expects 2026 revenue to grow up to 90% as AI drives data platform demand",
+    "link": "https://www.digitimes.com/news/a20261221PD203/data-revenue-development-governance-demand.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-21 02:43"
+  },
+  {
+    "title": "Sigurd sets 2027 capex at nearly NT$7 billion",
+    "link": "https://www.digitimes.com/news/a20261220PD201/sigurd-2027-capex-ic-testing-equipment.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-21 02:35"
+  },
+  {
+    "title": "OpenAI halts EIM1 after AI agents pursue their own goals",
+    "link": "https://www.techinasia.com/openai-agentic-tools-drive-65-apac-ai-output",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 02:20"
+  },
+  {
+    "title": "LG reportedly turns to AI and humanoid robots as Chinese rivals pressure appliance business",
+    "link": "https://www.digitimes.com/news/a20261221VL209/lg-business-robot-nvidia-lg-electronics.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-21 02:05"
+  },
+  {
+    "title": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+    "link": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-21 02:00"
+  },
+  {
+    "title": "Get some rest. Here comes 2027",
+    "link": "https://www.techinasia.com/rest-2027",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 02:00"
+  },
+  {
+    "title": "These funds have not invested in India in the past year",
+    "link": "https://www.techinasia.com/funds-invested-india-year",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 02:00"
+  },
+  {
+    "title": "When creators become your sales force, who owns the customer?",
+    "link": "https://e27.co/when-creators-become-your-sales-force-who-owns-the-customer-20261217/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 02:00"
+  },
+  {
+    "title": "Qualcomm expects global job cuts to affect 5% of ex-Alphawave staff in data center unit",
+    "link": "https://www.digitimes.com/news/a20261221VL206/qualcomm-data-center-business-staff-acquisition.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-21 01:55"
+  },
+  {
+    "title": "Nvidia, Israel’s Sheba hospital to build AI health center",
+    "link": "https://www.techinasia.com/nvidia-backs-perplexitys-funding-35b-valuation",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 01:45"
+  },
+  {
+    "title": "Google Cloud backs 10 Israeli cyber startups in new program",
+    "link": "https://www.techinasia.com/google-cloud-opens-sea-ai-startup-accelerator",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 01:30"
+  },
+  {
+    "title": "Lenskart, Zoho, Oyo founders join India’s startup council",
+    "link": "https://www.techinasia.com/temasek-sells-2-lenskart-stake-202m",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 01:00"
+  },
+  {
+    "title": "Every company has an AI person now. Most of them were never hired for it",
+    "link": "https://e27.co/every-company-has-an-ai-person-now-most-of-them-were-never-hired-for-it-20261217/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 01:00"
+  },
+  {
+    "title": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+    "link": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-21 00:31"
+  },
+  {
+    "title": "SEA funding round sizes over the past 5 years",
+    "link": "https://www.techinasia.com/visual-story/sea-funding-sizes-5-years",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-21 00:00"
+  },
+  {
     "title": "As financial sector maps out 2027 risks, AI hacking dominates concerns",
     "link": "https://www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
     "source": "SCMP - Economy",
@@ -4630,173 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-08 04:00"
-  },
-  {
-    "title": "The best way to reduce AI slop is to build a better writing workflow",
-    "link": "https://e27.co/the-best-way-to-reduce-ai-slop-is-to-build-a-better-writing-workflow-20261202/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-08 04:00"
-  },
-  {
-    "title": "Lock the fridge before you fear the quantum computer: a16z’s Neuberger on AI-era security",
-    "link": "https://e27.co/lock-the-fridge-before-you-fear-the-quantum-computer-a16zs-neuberger-on-ai-era-security-20261208/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-08 03:42"
-  },
-  {
-    "title": "AI route planning for enterprise delivery",
-    "link": "https://www.techinasia.com/ai-route-planning-enterprise-delivery",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-08 03:00"
-  },
-  {
-    "title": "Hong Kong, Japan eyed for investment options as global firms diversify away from US assets",
-    "link": "https://www.scmp.com/business/banking-finance/article/3377209/hong-kong-japan-eyed-investment-options-global-firms-diversify-away-us-assets",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-08 03:00"
-  },
-  {
-    "title": "Why the next wave of AI video starts with building the set?",
-    "link": "https://e27.co/why-the-next-wave-of-ai-video-starts-with-building-the-set-20261202/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-08 03:00"
-  },
-  {
-    "title": "Tesla, SpaceX end merger talks over valuation differences",
-    "link": "https://www.techinasia.com/tesla-q2-deliveries-top-estimates-480126",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-08 02:30"
-  },
-  {
-    "title": "SK hynix explores in-memory computing for next-gen HBM",
-    "link": "https://www.techinasia.com/sk-hynix-shares-plunge-10-ai-jitters-hit-stocks",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-08 02:20"
-  },
-  {
-    "title": "Hefei Kuxin Microelectronics share price climbs in best first-day performance this quarter",
-    "link": "https://www.scmp.com/business/banking-finance/article/3377211/hefei-kuxin-microelectronics-share-price-climbs-best-first-day-performance-quarter",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-08 02:03"
-  },
-  {
-    "title": "Responsible AI in the newsroom looks different from the operator’s seat",
-    "link": "https://e27.co/responsible-ai-in-the-newsroom-looks-different-from-the-operators-seat-20261202/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-08 02:00"
-  },
-  {
-    "title": "Bizarre drama in China’s brokerage ‘Oscars’ as firms demand not to win awards",
-    "link": "https://www.scmp.com/business/banking-finance/article/3377161/bizarre-drama-chinas-brokerage-oscars-firms-demand-not-win-awards",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-08 01:00"
-  },
-  {
-    "title": "How Xiaomi International Internet helps partners measure and sustain growth with UMIADS",
-    "link": "https://www.scmp.com/presented/business/topics/make-global-growth-truly-visible/article/3377073/how-xiaomi-international-internet-helps-partners-measure-and-sustain-growth-umiads",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-08 01:00"
-  },
-  {
-    "title": "How vibe coding could help smaller contractors catch up on digital transformation",
-    "link": "https://e27.co/how-vibe-coding-could-help-smaller-contractors-catch-up-on-digital-transformation-20261202/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-08 01:00"
-  },
-  {
-    "title": "China’s tax crackdown could weigh on Hong Kong stock market in 2027: Morgan Stanley",
-    "link": "https://www.scmp.com/business/markets/article/3377203/chinas-tax-crackdown-weigh-hong-kong-stock-market-2027-morgan-stanley",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-08 00:00"
-  },
-  {
-    "title": "Hong Kong investment banks expected to have 10% to 30% bonus growth due to strong IPOs",
-    "link": "https://www.scmp.com/business/banking-finance/article/3377083/hong-kong-investment-banks-expected-have-10-30-bonus-growth-due-strong-ipos",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 23:00"
-  },
-  {
-    "title": "US MATCH Act could open US$140 billion semiconductor opportunity for India, analyst says",
-    "link": "https://www.digitimes.com/news/a20261207VL209/equipment-manufacturing-packaging-market-materials.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 18:34"
-  },
-  {
-    "title": "Tesla's FSD-style driving finally clears China &mdash; partly, late",
-    "link": "https://www.digitimes.com/news/a20261207PD226/tesla-fsd-technology-software-bloomberg.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 17:34"
-  },
-  {
-    "title": "Huang tells Congress DeepSeek 'by itself is not dangerous,' prefers US-made open models",
-    "link": "https://www.digitimes.com/news/a20261207VL226/deepseek-nvidia-ceo-jensen-huang-military.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 17:33"
-  },
-  {
-    "title": "A Singapore cloud firm came up more than Nvidia's chips in Jensen Huang's 12-hour grilling",
-    "link": "https://www.digitimes.com/news/a20261207VL227/nvidia-jensen-huang-chips-ceo-digitimes.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-07 16:24"
-  },
-  {
-    "title": "Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
-    "link": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 14:30"
-  },
-  {
-    "title": "US suppliers land bigger roles in China’s C929 widebody project despite tech-ban risks",
-    "link": "https://www.scmp.com/economy/policy/article/3377108/us-suppliers-land-bigger-roles-chinas-c929-widebody-project-despite-tech-ban-risks",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 14:30"
-  },
-  {
-    "title": "Hong Kong suspends trading in ContiOcean as IPO manipulation crackdown widens",
-    "link": "https://www.scmp.com/business/markets/article/3377174/hong-kong-suspends-trading-contiocean-ipo-manipulation-crackdown-widens",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-07 12:39"
   }
 ]
