@@ -1,5 +1,69 @@
 [
   {
+    "title": "FICT targets Chiplet integration with multilayer glass substrate",
+    "link": "https://www.digitimes.com/news/a20261222PD204/glass-substrate-packaging-substrate-technology-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 16:55"
+  },
+  {
+    "title": "Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment",
+    "link": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 16:52"
+  },
+  {
+    "title": "South Korea grows oxide crystals 21-fold with aluminum, a step toward high-mobility displays and 3D memory",
+    "link": "https://www.digitimes.com/news/a20261221PD216/display-3d-materials-aluminum-dram.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 16:38"
+  },
+  {
+    "title": "Nexora's EDA business passes half of revenue on Synopsys HAPS modules",
+    "link": "https://www.digitimes.com/news/a20261222PD209/eda-revenue-synopsys-business-design.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 16:30"
+  },
+  {
+    "title": "Intel warns AI may threaten encryption sooner than quantum computing as PQC urgency grows",
+    "link": "https://www.digitimes.com/news/a20261222PD234/intel-quantum-quantum-computing-security-cybersecurity.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 16:05"
+  },
+  {
+    "title": "Samsung taps Cubixel for HBM inspection tools",
+    "link": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 14:55"
+  },
+  {
+    "title": "MiniMax partners with four China-based EDA firms after M4 completes 55nm AI accelerator design",
+    "link": "https://www.digitimes.com/news/a20261222PD237/design-minimax-eda-accelerator-55nm.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 14:09"
+  },
+  {
+    "title": "Foxconn enlists Kawasaki for AI robotics joint venture in Taiwan",
+    "link": "https://www.digitimes.com/news/a20261222PD236/foxconn-kawasaki-robot-subsidiary-data.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 13:08"
+  },
+  {
     "title": "Mapping the firms dominating Japan’s health sector",
     "link": "https://www.techinasia.com/visual-story/mapping-firms-dominating-japans-health-sector",
     "source": "Tech in Asia",
@@ -192,6 +256,30 @@
     "published_at": "2026-12-22 05:00"
   },
   {
+    "title": "Moonshot unveils faster, lower-cost Kimi AI model",
+    "link": "https://www.techinasia.com/moonshot-ai-explores-k3-deals-microsoft-amazon-google",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-22 04:19"
+  },
+  {
+    "title": "27 Southeast Asian AI startups to watch in 2027",
+    "link": "https://www.techinasia.com/visual-story/27-southeast-asian-ai-startups-watch-2027",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-22 04:00"
+  },
+  {
+    "title": "A list of fundraising startups from Asia and beyond (Updated)",
+    "link": "https://www.techinasia.com/visual-story/list-fundraising-startups-southeast-asia-india",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-22 04:00"
+  },
+  {
     "title": "Pfizer and Evonik use this Singapore startup’s AI. Now it has US$2M to expand",
     "link": "https://e27.co/pfizer-and-evonik-use-this-singapore-startups-ai-now-it-has-us2m-to-expand-20261222/",
     "source": "e27 (Startups)",
@@ -208,12 +296,44 @@
     "published_at": "2026-12-22 03:00"
   },
   {
+    "title": "AT&T pays $59m over breaches exposing customer records",
+    "link": "https://www.techinasia.com/verizon-ceo-sees-ai-replacing-large-share-support-tasks",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-22 02:35"
+  },
+  {
     "title": "AI could widen the gap between corporate giants and everyone else, AMRO warns",
     "link": "https://e27.co/ai-could-widen-the-gap-between-corporate-giants-and-everyone-else-amro-warns-20261221/",
     "source": "e27 (Startups)",
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-22 02:30"
+  },
+  {
+    "title": "Samsung Electronics plans agentic AI across devices in 2027",
+    "link": "https://www.techinasia.com/samsung-electronics-q2-profit-soaring-ai-memory",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-22 02:23"
+  },
+  {
+    "title": "Roblox faces FTC lawsuit over child safety claims",
+    "link": "https://www.techinasia.com/roblox-launch-kids-teen-accounts-safety",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-22 02:05"
+  },
+  {
+    "title": "These funds have not invested in China in the past year",
+    "link": "https://www.techinasia.com/funds-invested-china-year",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-22 02:00"
   },
   {
     "title": "How China’s booming microdramas grab audience attention, challenge listed video platforms",
@@ -4678,125 +4798,5 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-10 01:02"
-  },
-  {
-    "title": "Academia Sinica develops world-first electrically driven 2D microlaser, advancing Angstrom-era photonic chips integration",
-    "link": "https://www.digitimes.com/news/a20261209PD220/academia-sinica-taiwan-chips-materials-photonics.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-10 01:01"
-  },
-  {
-    "title": "NWD sells luxury flat for record HK$90m as it rushes to reduce debt load",
-    "link": "https://www.scmp.com/business/companies/article/3377474/nwd-sells-luxury-flat-record-hk90m-it-rushes-reduce-debt-load",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-10 01:00"
-  },
-  {
-    "title": "A Vietnamese outsourcer is hiring for AI skills its biggest clients won’t let it use",
-    "link": "https://e27.co/a-vietnamese-outsourcer-is-hiring-for-ai-skills-its-biggest-clients-wont-let-it-use-20261207/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-10 01:00"
-  },
-  {
-    "title": "UK AI firm Vivox adds APAC registry data to compliance agents",
-    "link": "https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-10 00:45"
-  },
-  {
-    "title": "Temasek eyes higher AI exposure after US stock selloff",
-    "link": "https://www.techinasia.com/temasek-investment-report-lifts-samsung-sk-hynix-shares",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-10 00:40"
-  },
-  {
-    "title": "Australia fines TikTok $240,000 over under-16 ban compliance",
-    "link": "https://www.techinasia.com/tiktok-ceo-urges-firms-address-ai-cybersecurity-risks",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-10 00:37"
-  },
-  {
-    "title": "Razorpay headcount falls 11% ahead of IPO, filing shows",
-    "link": "https://www.techinasia.com/razorpay-reportedly-plans-500m-ipo",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-10 00:35"
-  },
-  {
-    "title": "Nvidia’s delayed filing reveals US probes, export risks",
-    "link": "https://www.techinasia.com/nvidia-expands-export-compliance-overseas-gpu-tracking",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-10 00:32"
-  },
-  {
-    "title": "China’s new EV battery safety rules could accelerate shift to solid-state tech: analysts",
-    "link": "https://www.scmp.com/business/china-evs/article/3377436/chinas-new-ev-battery-safety-rules-could-accelerate-shift-solid-state-tech-analysts",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-10 00:00"
-  },
-  {
-    "title": "Hong Kong follows US Federal Reserve with second base rate increase this year",
-    "link": "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-09 23:31"
-  },
-  {
-    "title": "Making Smart Technology Feel at Home",
-    "link": "https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3377298/making-smart-technology-feel-home",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-09 21:00"
-  },
-  {
-    "title": "Hong Kong passes bill to give fund managers tax breaks on carried interest",
-    "link": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-09 11:00"
-  },
-  {
-    "title": "China won’t achieve scale in memory chips for AI until at least 2028, research firm says",
-    "link": "https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-09 10:30"
-  },
-  {
-    "title": "Spotify to cut 5% of workforce in global restructuring",
-    "link": "https://www.techinasia.com/naver-spotify-look-to-expand-partnership-in-korea",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-09 10:07"
-  },
-  {
-    "title": "Tesla posts a sales rebound in China, easing downturn concern in world’s largest EV market",
-    "link": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-09 10:00"
   }
 ]
