@@ -1,5 +1,29 @@
 [
   {
+    "title": "Sunlight Reit receives boost with AA- credit rating from ‘big name’ in Japan",
+    "link": "https://www.scmp.com/business/article/3379022/sunlight-reit-receives-boost-aa-credit-rating-big-name-japan",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-23 00:00"
+  },
+  {
+    "title": "Asia’s tech investors with the highest exit rates",
+    "link": "https://www.techinasia.com/asias-tech-investors-highest-exit-rate",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-23 00:00"
+  },
+  {
+    "title": "How will Australia’s extension of ban and higher rates affect Chinese demand for homes?",
+    "link": "https://www.scmp.com/business/article/3378931/how-will-australias-extension-ban-and-higher-rates-affect-chinese-demand-homes",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-22 23:00"
+  },
+  {
     "title": "FICT targets Chiplet integration with multilayer glass substrate",
     "link": "https://www.digitimes.com/news/a20261222PD204/glass-substrate-packaging-substrate-technology-2026.html",
     "source": "Digitimes (Tech/Semicon)",
@@ -112,6 +136,14 @@
     "published_at": "2026-12-22 10:00"
   },
   {
+    "title": "Indian healthtech startup Traya raises $54m in series C",
+    "link": "https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-22 09:21"
+  },
+  {
     "title": "Sony withdraws Tamron bid, clouding camera lens strategy",
     "link": "https://www.digitimes.com/news/a20261222PD232/sony-camera-lens-lens-maker-market.html",
     "source": "Digitimes (Tech/Semicon)",
@@ -208,6 +240,14 @@
     "published_at": "2026-12-22 07:51"
   },
   {
+    "title": "Malaysia tells data center operators to screen clients after US blacklists nine Malaysia-linked entities",
+    "link": "https://www.digitimes.com/news/a20261222VL221/data-center-cloud-chips-business-entity-list.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 07:00"
+  },
+  {
     "title": "Shanghai cracks down on unlicensed rideshares as sector swells as buffer for underemployed",
     "link": "https://www.scmp.com/economy/china-economy/article/3378950/shanghai-cracks-down-unlicensed-rideshares-sector-swells-buffer-underemployed",
     "source": "SCMP - Economy",
@@ -232,12 +272,52 @@
     "published_at": "2026-12-22 07:00"
   },
   {
+    "title": "Vying for open chiplet ground: MediaTek, Egis back US chiplet startup TYLsemi",
+    "link": "https://www.digitimes.com/news/a20261222PD230/mediatek-startup-technology-investment-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 06:53"
+  },
+  {
+    "title": "US-China-Korea LFP supply chain battle puts Aleees at key pivot",
+    "link": "https://www.digitimes.com/news/a20261222PD225/data-aleees-fuel-lithium-production.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 06:43"
+  },
+  {
+    "title": "China AI chip scandal exposes more challenging problem",
+    "link": "https://www.digitimes.com/news/a20261222VL215/china-ai-chip-scandal-business-capacity-revenue-sales.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 06:10"
+  },
+  {
+    "title": "Explainer: Trump's next chip decision, and what it means for Nvidia, TSMC, Taiwan's ODMs, and China",
+    "link": "https://www.digitimes.com/news/a20261222VL214/usa-china-export-restrictions-chips-donald-trump-nvidia-taiwan-tsmc.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 06:03"
+  },
+  {
     "title": "Hong Kong finance staff scrap Christmas holidays amid cyberattack fears, sources say",
     "link": "https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say",
     "source": "SCMP - Economy",
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-12-22 06:00"
+  },
+  {
+    "title": "Anthropic's revenue lead exposes widening divide between AI adoption and monetization",
+    "link": "https://www.digitimes.com/news/a20261222VL213/anthropic-llm-commercial-revenue-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 05:50"
   },
   {
     "title": "LG Electronics deepens Google tie-up on in-car software",
@@ -254,6 +334,22 @@
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-12-22 05:00"
+  },
+  {
+    "title": "Commentary: Jensen Huang, Qian Xuesen and the price of US suspicion",
+    "link": "https://www.digitimes.com/news/a20261222PD215/jensen-huang-nvidia-ceo-security-technology.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 04:49"
+  },
+  {
+    "title": "China's X-Humanoid bets on wheels over legs for factory robots",
+    "link": "https://www.digitimes.com/news/a20261222VL211/robot-industrial-cost-2027.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-22 04:45"
   },
   {
     "title": "Moonshot unveils faster, lower-cost Kimi AI model",
@@ -4702,101 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-10 03:00"
-  },
-  {
-    "title": "Memory maker Rayson Hi-Tech opens books for US$137 million Hong Kong IPO",
-    "link": "https://www.scmp.com/business/banking-finance/article/3377506/memory-maker-rayson-hi-tech-opens-books-us137-million-hong-kong-ipo",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-10 02:36"
-  },
-  {
-    "title": "Rethinking B2B content and ad budgets for the AI buying era",
-    "link": "https://www.techinasia.com/rethinking-b2b-content-ad-budgets-ai-buying-era",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-10 02:09"
-  },
-  {
-    "title": "Higher prices, stronger demand? Apple nears 30% China smartphone share in October",
-    "link": "https://www.digitimes.com/news/a20261209PD225/apple-2026-demand-sales-iphone.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-10 02:03"
-  },
-  {
-    "title": "Why every app is quietly becoming a social network",
-    "link": "https://e27.co/every-app-is-becoming-a-social-network-20261117/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-10 02:00"
-  },
-  {
-    "title": "Taiwan chip tester Sigurd chases AI's next bottleneck: connectivity",
-    "link": "https://www.digitimes.com/news/a20261209PD234/testing-sigurd-packaging-communications-2026.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-10 01:56"
-  },
-  {
-    "title": "Malaysia plans separate US, China-linked AI systems",
-    "link": "https://www.techinasia.com/ibm-ceo-india-is-competitive-in-ai-strong-in-deployment",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-10 01:54"
-  },
-  {
-    "title": "Priced out of OLED masks, Taiwan's FineMat sells a plant and bets on chip materials",
-    "link": "https://www.digitimes.com/news/a20261209PD231/finemat-plant-materials-2026-business.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-10 01:47"
-  },
-  {
-    "title": "Walmart-backed PhonePe turns profitable ahead of IPO",
-    "link": "https://www.techinasia.com/phonepe-plans-to-list-ipo-in-april-2026",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-10 01:43"
-  },
-  {
-    "title": "Japan's TEL to upgrade new plant with AI and robots",
-    "link": "https://www.digitimes.com/news/a20261210PD205/tokyo-electron-nvidia-plant-equipment-digital-transformation.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-10 01:41"
-  },
-  {
-    "title": "Saudi Arabia emerges as an unexpected growth market as Taiwanese drone makers target 10x higher unit prices in the Middle East",
-    "link": "https://www.digitimes.com/news/a20261210PD209/taiwan-market-exports-czech-republic.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-10 01:30"
-  },
-  {
-    "title": "Accelerating PQC migration unlocks four growth opportunities for Taiwan chipmakers",
-    "link": "https://www.digitimes.com/news/a20261210PD208/taiwan-growth-technology-security-chips.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-10 01:13"
-  },
-  {
-    "title": "Ligitek bets on silicon photonics, AI imaging, energy engineering to drive 2027 growth",
-    "link": "https://www.digitimes.com/news/a20261209PD219/ligitek-led-packaging-silicon-2027-growth.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-10 01:02"
   }
 ]
