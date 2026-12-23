@@ -1,5 +1,13 @@
 [
   {
+    "title": "Buyers more cautious as higher interest rates hit Hong Kong’s residential property market",
+    "link": "https://www.scmp.com/business/article/3379146/buyers-more-cautious-higher-interest-rates-hit-hong-kongs-residential-property-market",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-23 23:00"
+  },
+  {
     "title": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents",
     "link": "https://www.scmp.com/presented/business/banking-finance/topics/hashkey-hkust-2027-ai-outlook/article/3379063/hashkey-and-hkust-unveil-2027-digital-asset-outlook-using-480-ai-agents",
     "source": "SCMP - Economy",
@@ -248,6 +256,14 @@
     "published_at": "2026-12-23 06:20"
   },
   {
+    "title": "Anthropic agents found to show dishonesty as AI workforces expand and RSI approaches",
+    "link": "https://www.digitimes.com/news/a20261223VL214/anthropic-ai-agent-development-cybersecurity.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-23 06:19"
+  },
+  {
     "title": "Malaysia’s chip boom has a clear 2027 and a foggy 2028",
     "link": "https://e27.co/malaysias-chip-boom-has-a-clear-2027-and-a-foggy-2028-20261223/",
     "source": "e27 (Startups)",
@@ -264,6 +280,14 @@
     "published_at": "2026-12-23 06:00"
   },
   {
+    "title": "Led by ICT, electronic components, Taiwan's exports set to top US$1 trillion for the first time in 2027",
+    "link": "https://www.digitimes.com/news/a20261223PD218/exports-taiwan-2027-electronic-components-growth.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-23 05:50"
+  },
+  {
     "title": "Samsung, Intel bring AI features to commercial networks",
     "link": "https://www.techinasia.com/samsung-sds-lg-cns-target-ai-data-center-growth-asia",
     "source": "Tech in Asia",
@@ -272,12 +296,60 @@
     "published_at": "2026-12-23 05:50"
   },
   {
+    "title": "CXMT is spending its DRAM windfall on chip supply chain to last beyond current boom",
+    "link": "https://www.digitimes.com/news/a20261223VL212/cxmt-dram-chip-supply-equipment.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-23 05:20"
+  },
+  {
+    "title": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
+    "link": "https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-23 04:55"
+  },
+  {
     "title": "Singapore calls in a forensic inspector to find out what Megaspeed really is",
     "link": "https://e27.co/singapore-calls-in-a-forensic-inspector-to-find-out-what-megaspeed-really-is-20261223/",
     "source": "e27 (Startups)",
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-23 04:53"
+  },
+  {
+    "title": "LG Display upgrades world's largest OLED panel with 140% brightness boost, AI-driven cost reductions",
+    "link": "https://www.digitimes.com/news/a20261223PD217/lg-display-panel-oled-tv-cost-manufacturing.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-23 04:34"
+  },
+  {
+    "title": "Nvidia supplier Ibiden's substrate capacity nearly fully booked through 2035",
+    "link": "https://www.digitimes.com/news/a20261223VL207/ibiden-nvidia-capacity-substrate-supplier.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-23 04:28"
+  },
+  {
+    "title": "Kinsus adds NT$14.65 billion in capex, targets 25% ABF substrate capacity expansion in 2027",
+    "link": "https://www.digitimes.com/news/a20261223PD222/kinsus-capex-abf-substrate-capacity-2027.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-23 04:25"
+  },
+  {
+    "title": "Japan moves to bring overseas cloud access to AI computing under export controls",
+    "link": "https://www.digitimes.com/news/a20261223VL206/government-data-center-technology-2027-hardware.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-23 04:23"
   },
   {
     "title": "Agents take the wheel: Robinhood’s AI retail trading leap draws contrast with China",
@@ -416,12 +488,28 @@
     "published_at": "2026-12-23 01:10"
   },
   {
+    "title": "Pricing AI on the mistakes it prevents makes sense in Indonesia",
+    "link": "https://www.techinasia.com/pricing-ai-based-errors-prevented-sense-indonesia",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-23 01:00"
+  },
+  {
     "title": "AI agents are about to make productivity a vanity metric",
     "link": "https://e27.co/ai-agents-are-about-to-make-productivity-a-vanity-metric-20261215/",
     "source": "e27 (Startups)",
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-23 01:00"
+  },
+  {
+    "title": "2026: The year profits became sexy",
+    "link": "https://www.techinasia.com/2026-the-year-profits-became-sexy",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-23 00:30"
   },
   {
     "title": "Sunlight Reit receives boost with AA- credit rating from ‘big name’ in Japan",
@@ -4710,93 +4798,5 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-11 07:01"
-  },
-  {
-    "title": "Singapore’s top-funded tech companies in the last decade",
-    "link": "https://www.techinasia.com/visual-story/singapores-topfunded-tech-companies-decade",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 07:00"
-  },
-  {
-    "title": "Poon’s HK$1.5m fine, fat bank bonuses: 5 figures investors are watching this week",
-    "link": "https://www.scmp.com/business/markets/article/3377698/poons-hk15m-fine-fat-bank-bonuses-5-figures-investors-are-watching-week",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-11 07:00"
-  },
-  {
-    "title": "Building unmanned combat aircraft for domestic defense",
-    "link": "https://www.techinasia.com/building-unmanned-combat-aircraft-domestic-defense",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 07:00"
-  },
-  {
-    "title": "Iron Force Industrial sees steady auto parts demand, ships AI server manifolds",
-    "link": "https://www.digitimes.com/news/a20261211PD228/iron-force-revenue-2026-demand-automotive.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 06:59"
-  },
-  {
-    "title": "Meta links small-business AI Muse to Adobe, HubSpot, Xero",
-    "link": "https://www.techinasia.com/meta-adds-spaces-muse-ai-agents-organizing-projects",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 06:56"
-  },
-  {
-    "title": "From AI shortage to glut: NAND's high-stakes road to 2030",
-    "link": "https://www.digitimes.com/news/a20261208RS400/nand-demand-ai-inference-growth-2030.html?chid=2",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 06:43"
-  },
-  {
-    "title": "Pegatron November revenue falls 28.7% MoM as shipments cool",
-    "link": "https://www.digitimes.com/news/a20261211PD226/pegatron-revenue-shipments-2026-business.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 06:43"
-  },
-  {
-    "title": "Chinese EV makers say tighter US export controls have not hit self-driving chip supply",
-    "link": "https://www.scmp.com/business/china-evs/article/3377693/chinese-ev-makers-say-tighter-us-export-controls-have-not-hit-self-driving-chip-supply",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-11 06:00"
-  },
-  {
-    "title": "Can sodium-ion batteries recharge CATL? First storage deliveries begin",
-    "link": "https://www.scmp.com/business/china-evs/article/3377672/can-sodium-ion-batteries-recharge-catl-first-storage-deliveries-begin",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-11 05:00"
-  },
-  {
-    "title": "Singapore’s learners are pairing agentic AI courses with critical thinking, Coursera data shows",
-    "link": "https://e27.co/singapores-learners-are-pairing-agentic-ai-courses-with-critical-thinking-coursera-data-shows-20261211/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 04:57"
-  },
-  {
-    "title": "Mapping the startups setting the pace in Korea’s AI sector",
-    "link": "https://www.techinasia.com/visual-story/mapping-koreas-leading-ai-startups",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 04:00"
   }
 ]
