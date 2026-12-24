@@ -1,5 +1,77 @@
 [
   {
+    "title": "Head Office, Branches, and Overseas Offices",
+    "link": "https://www.boj.or.jp/en/about/outline/location/map.htm",
+    "source": "Bank of Japan (BOJ)",
+    "category": "Official Stats/Policy",
+    "region": "East Asia",
+    "published_at": "2026-12-24 21:05"
+  },
+  {
+    "title": "Responsibilities of the Governor, Deputy Governors, and Executive Directors",
+    "link": "https://www.boj.or.jp/en/about/organization/tanto.htm",
+    "source": "Bank of Japan (BOJ)",
+    "category": "Official Stats/Policy",
+    "region": "East Asia",
+    "published_at": "2026-12-24 21:05"
+  },
+  {
+    "title": "Organization of Head office, Branches and Offices",
+    "link": "https://www.boj.or.jp/en/about/organization/chart/index.htm",
+    "source": "Bank of Japan (BOJ)",
+    "category": "Official Stats/Policy",
+    "region": "East Asia",
+    "published_at": "2026-12-24 21:05"
+  },
+  {
+    "title": "The Bank's Organizational Core Principles",
+    "link": "https://www.boj.or.jp/en/about/activities/principle.htm",
+    "source": "Bank of Japan (BOJ)",
+    "category": "Official Stats/Policy",
+    "region": "East Asia",
+    "published_at": "2026-12-24 21:05"
+  },
+  {
+    "title": "Medium-Term Strategic Plan",
+    "link": "https://www.boj.or.jp/en/about/activities/strategy/index.htm",
+    "source": "Bank of Japan (BOJ)",
+    "category": "Official Stats/Policy",
+    "region": "East Asia",
+    "published_at": "2026-12-24 21:05"
+  },
+  {
+    "title": "Business Continuity Planning",
+    "link": "https://www.boj.or.jp/en/about/bcp/index.htm",
+    "source": "Bank of Japan (BOJ)",
+    "category": "Official Stats/Policy",
+    "region": "East Asia",
+    "published_at": "2026-12-24 21:05"
+  },
+  {
+    "title": "2026 review: US and China tighten controls in escalating chip rivalry",
+    "link": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 18:17"
+  },
+  {
+    "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
+    "link": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 17:33"
+  },
+  {
+    "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
+    "link": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 16:35"
+  },
+  {
     "title": "MediaTek's Rick Tsai named as one of 2026's top-performing CEOs",
     "link": "https://www.digitimes.com/news/a20261224VL230/mediatek-rick-tsai-2026-performance-earnings.html",
     "source": "Digitimes (Tech/Semicon)",
@@ -120,12 +192,52 @@
     "published_at": "2026-12-24 07:59"
   },
   {
+    "title": "US-China truce buys time for tariffs, not chip export controls",
+    "link": "https://www.digitimes.com/news/a20261224VL222/beijing-wto-2025-equipment.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 07:47"
+  },
+  {
+    "title": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
+    "link": "https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 07:30"
+  },
+  {
     "title": "Two Germans moved to a knitwear town in India to take on a garment factory’s hardest job",
     "link": "https://e27.co/two-germans-moved-to-a-knitwear-town-in-india-to-take-on-a-garment-factorys-hardest-job-20261224/",
     "source": "e27 (Startups)",
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-24 07:27"
+  },
+  {
+    "title": "<sub></sub>AI data centers and EU rules drive new breaker investment",
+    "link": "https://www.digitimes.com/news/a20261224PD227/data-investment-equipment-abb-plant.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 07:07"
+  },
+  {
+    "title": "China's rare earth giants close in on the real chokepoint: separation",
+    "link": "https://www.digitimes.com/news/a20261224VL206/supply-chain-2024.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 07:05"
+  },
+  {
+    "title": "Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president",
+    "link": "https://www.digitimes.com/news/a20261224PD214/taiwan-equipment-2024-tsri-tsmc.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 07:01"
   },
   {
     "title": "Xpeng vice chairman sells 2 million shares worth $10.1m",
@@ -4686,117 +4798,5 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-12 06:17"
-  },
-  {
-    "title": "DIGITIMES Insight: SpaceX's first Starship upper-stage catch puts reusability at the heart of Starmind plans",
-    "link": "https://www.digitimes.com/news/a20261211PD223/spacex-recovery-launch-2026-starlink.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:17"
-  },
-  {
-    "title": "Macroblock targets scale-up AI optical communications, LED display growth by 2027",
-    "link": "https://www.digitimes.com/news/a20261211PD221/display-macroblock-2027-communications-growth.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:17"
-  },
-  {
-    "title": "Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028",
-    "link": "https://www.digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:16"
-  },
-  {
-    "title": "NewsLatest news from the BOT",
-    "link": "https://www.bot.or.th/en/news-and-media/news.html",
-    "source": "Bank of Thailand (BOT)",
-    "category": "Official Stats/Policy",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 05:20"
-  },
-  {
-    "title": "SpeechesLatest Speeches of Governor, Deputy Governors and BOT Executive",
-    "link": "https://www.bot.or.th/en/news-and-media/speeches.html",
-    "source": "Bank of Thailand (BOT)",
-    "category": "Official Stats/Policy",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 05:20"
-  },
-  {
-    "title": "Activities and EventsEvents/Activities held by the BOT to strengthen relationships with stakeholders",
-    "link": "https://www.bot.or.th/en/news-and-media/activities.html",
-    "source": "Bank of Thailand (BOT)",
-    "category": "Official Stats/Policy",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 05:20"
-  },
-  {
-    "title": "Financial Institutions HolidayList of holidays for financial institutions and specialized financial institutions",
-    "link": "https://www.bot.or.th/en/financial-institutions-holiday.html",
-    "source": "Bank of Thailand (BOT)",
-    "category": "Official Stats/Policy",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 05:20"
-  },
-  {
-    "title": "Monetary PolicyMaintaining the price levels not to fluctuate too quickly in order to support the nation's sustainable economic development",
-    "link": "https://www.bot.or.th/en/our-roles/monetary-policy.html",
-    "source": "Bank of Thailand (BOT)",
-    "category": "Official Stats/Policy",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 05:20"
-  },
-  {
-    "title": "Monetary Policy Committee Meeting",
-    "link": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
-    "source": "Bank of Thailand (BOT)",
-    "category": "Official Stats/Policy",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 05:20"
-  },
-  {
-    "title": "Monetary Policy Publications",
-    "link": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-publication.html",
-    "source": "Bank of Thailand (BOT)",
-    "category": "Official Stats/Policy",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 05:20"
-  },
-  {
-    "title": "Location (Guide Map to Head Office) / Visiting the Bank",
-    "link": "https://www.boj.or.jp/en/about/outline/location/index.htm",
-    "source": "Bank of Japan (BOJ)",
-    "category": "Official Stats/Policy",
-    "region": "East Asia",
-    "published_at": "2026-12-12 05:20"
-  },
-  {
-    "title": "South Korea’s startup funding, as explained in charts",
-    "link": "https://www.techinasia.com/visual-story/capital-south-korea-south-koreas-funding-landscape",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 04:00"
-  },
-  {
-    "title": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
-    "link": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-12 03:00"
-  },
-  {
-    "title": "OpenAI eyes IPO as early as 2027 to expand funding options",
-    "link": "https://www.techinasia.com/openai-struggles-close-20b-funding-report",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 02:09"
   }
 ]
