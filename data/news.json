@@ -1,5 +1,189 @@
 [
   {
+    "title": "BOE reportedly wins Apple's approval to supply iPad Air OLED panels",
+    "link": "https://www.digitimes.com/news/a20261224VL214/boe-apple-ipad-air-production-supplier.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 04:27"
+  },
+  {
+    "title": "China tightens its rare earth paper trail from mine to port",
+    "link": "https://www.digitimes.com/news/a20261224VL218/materials-production.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 04:25"
+  },
+  {
+    "title": "Tian Zheng enters SLT testing, eyes 30% 2027 revenue growth",
+    "link": "https://www.digitimes.com/news/a20261224PD219/equipment-revenue-slt-2027-testing.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 04:15"
+  },
+  {
+    "title": "ASML's next China fight is over the machines it has already sold",
+    "link": "https://www.digitimes.com/news/a20261224VL217/asml-duv-sales-dutch.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 04:04"
+  },
+  {
+    "title": "Tencent leads Hong Kong’s US$19 billion buy-backs this year as share prices slump",
+    "link": "https://www.scmp.com/business/china-business/article/3379204/tencent-leads-hong-kongs-us19-billion-buy-backs-year-share-prices-slump",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-24 04:00"
+  },
+  {
+    "title": "The 50 top-funded greentech companies in Asia",
+    "link": "https://www.techinasia.com/50-topfunded-cleantech-companies-asia",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 04:00"
+  },
+  {
+    "title": "Huahong Grace directs CNY3.86B of share-sale proceeds to Huali technology upgrades and specialty-process development",
+    "link": "https://www.digitimes.com/news/a20261224VL207/huali-technology-shanghai-grace-semiconductor-manufacturing-capacity.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 03:58"
+  },
+  {
+    "title": "Samsung, SK Hynix reportedly extend memory supply deals to seven years",
+    "link": "https://www.digitimes.com/news/a20261224VL211/samsung-sk-hynix-2028-demand-technology.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 03:45"
+  },
+  {
+    "title": "India keeps laptop, server import permits through 2027 as US trade deal nears",
+    "link": "https://www.digitimes.com/news/a20261224VL202/pc-2027-government-shipments-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 03:35"
+  },
+  {
+    "title": "LG Innotek validates camera module in orbit as space camera market set to double by 2031",
+    "link": "https://www.digitimes.com/news/a20261224PD211/lg-innotek-camera-module-camera-market-performance.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 03:26"
+  },
+  {
+    "title": "Your next customer may never click a link: What AI search means for your website",
+    "link": "https://e27.co/your-next-customer-may-never-click-a-link-what-ai-search-means-for-your-website-20261217/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 03:00"
+  },
+  {
+    "title": "Pony.ai, Verne, Uber plan Berlin robotaxi launch in 2027",
+    "link": "https://www.techinasia.com/uber-chinas-ponyai-test-robotaxis-london",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 02:36"
+  },
+  {
+    "title": "Peet’s Coffee expands burger line in China to make a splash in tough market",
+    "link": "https://www.scmp.com/business/china-business/article/3379180/peets-coffee-expands-burger-line-china-make-splash-tough-market",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-24 02:00"
+  },
+  {
+    "title": "Hong Kong's investment entrant scheme drives demand for wealth planning",
+    "link": "https://www.scmp.com/presented/business/topics/new-capital-investment-entrant-scheme/article/3375864/hong-kongs-investment-entrant-scheme-drives-demand-wealth-planning",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-24 02:00"
+  },
+  {
+    "title": "For SMEs, master data decides more of a system project than the software you choose",
+    "link": "https://e27.co/for-smes-master-data-decides-more-of-a-system-project-than-the-software-you-choose-20261217/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 02:00"
+  },
+  {
+    "title": "DHL warns of supply chain delays for Asia Pacific data centers",
+    "link": "https://www.techinasia.com/nvidia-joins-103m-series-d-for-uk-self-driving-startup-oxa",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 01:46"
+  },
+  {
+    "title": "Four in 10 developers have shipped AI-written code they did not fully understand",
+    "link": "https://e27.co/four-in-10-developers-have-shipped-ai-written-code-they-did-not-fully-understand-20261223/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 01:30"
+  },
+  {
+    "title": "Mistral sees opening in Asia as US curbs hit Chinese labs",
+    "link": "https://www.techinasia.com/mistral-sees-opening-asia-curbs-hit-chinese-labs",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 01:00"
+  },
+  {
+    "title": "Lack of traction is not always a product problem, sometimes it is a geography problem",
+    "link": "https://e27.co/lack-of-traction-is-not-always-a-product-problem-sometimes-it-is-a-geography-problem-20261217/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 01:00"
+  },
+  {
+    "title": "Price the mistake, not the person",
+    "link": "https://www.techinasia.com/price-the-mistake-not-the-person",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 00:30"
+  },
+  {
+    "title": "SK hynix commits $10b to externally managed AI, chip fund",
+    "link": "https://www.techinasia.com/sk-hynix-plans-75b-shareholder-returns-record-profit",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 00:21"
+  },
+  {
+    "title": "Indian EV maker Bounce raises $27m led by Sofina",
+    "link": "https://www.techinasia.com/doordash-shares-rise-on-strong-q1-forecast",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-24 00:19"
+  },
+  {
+    "title": "China’s luxury shoppers are pulling back – and European fashion houses are feeling it",
+    "link": "https://www.scmp.com/business/companies/article/3379153/chinas-luxury-shoppers-are-pulling-back-and-european-fashion-houses-are-feeling-it",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-24 00:00"
+  },
+  {
     "title": "Buyers more cautious as higher interest rates hit Hong Kong’s residential property market",
     "link": "https://www.scmp.com/business/article/3379146/buyers-more-cautious-higher-interest-rates-hit-hong-kongs-residential-property-market",
     "source": "SCMP - Economy",
@@ -4614,189 +4798,5 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-11 09:47"
-  },
-  {
-    "title": "Manufacturing, not design, remains China's hurdle to chip self-sufficiency",
-    "link": "https://www.digitimes.com/news/a20261211VL220/self-sufficiency-design-ai-chip-manufacturing-production.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 09:32"
-  },
-  {
-    "title": "Analysis: Nvidia breakup call echoes an idea Trump once floated",
-    "link": "https://www.digitimes.com/news/a20261209PD237/nvidia-jensen-huang-antitrust-security.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 09:18"
-  },
-  {
-    "title": "HKEX launches consultation on merging GEM with main board",
-    "link": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-11 09:12"
-  },
-  {
-    "title": "GPU demand surges across Asia-Pacific as Taiwan's AI supply chain faces mounting compliance risks",
-    "link": "https://www.digitimes.com/news/a20261211PD208/gpu-supply-chain-demand-taiwan-nvidia.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 09:10"
-  },
-  {
-    "title": "WhatsApp to curb AI assistants like Instinct in the US",
-    "link": "https://www.techinasia.com/amd-invest-1b-meta-ai-chip-partnership-grows",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 09:10"
-  },
-  {
-    "title": "HKMA strikes 10-year deal to lease 18 floors of IGC tower in West Kowloon",
-    "link": "https://www.scmp.com/business/banking-finance/article/3377742/hkma-strikes-10-year-deal-lease-18-floors-igc-tower-west-kowloon",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-11 09:07"
-  },
-  {
-    "title": "Meet the 20 top-funded startups and tech companies in Hong Kong",
-    "link": "https://www.techinasia.com/meet-20-topfunded-startups-tech-companies-hong-kong",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 09:00"
-  },
-  {
-    "title": "Sea is building the data centre its CEO said it didn’t need",
-    "link": "https://e27.co/sea-is-building-the-data-centre-its-ceo-said-it-didnt-need-20261211/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 08:52"
-  },
-  {
-    "title": "A European fortress is unlikely even as EU wakes up to ‘China shock 2.0’",
-    "link": "https://www.scmp.com/opinion/world-opinion/article/3377341/european-fortress-unlikely-even-eu-wakes-china-shock-20",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-11 08:30"
-  },
-  {
-    "title": "Nvidia to retain ownership, inspect AI chips abroad",
-    "link": "https://www.techinasia.com/nvidia-chip-sellers-block-neocloud-sales-tied-china",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 08:26"
-  },
-  {
-    "title": "Tsang Yow's semiconductor equipment parts top 15% of November revenue",
-    "link": "https://www.digitimes.com/news/a20261211PD227/tsang-yow-equipment-revenue-shipments-demand.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 08:20"
-  },
-  {
-    "title": "Memory costs hit displays: notebook panel orders could fall 25% in 4Q26",
-    "link": "https://www.digitimes.com/news/a20261211PD217/demand-auo-panel-revenue-hannstar.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 08:20"
-  },
-  {
-    "title": "HKMA’s Faster Payment System to link up with UnionPay for global payments from Monday",
-    "link": "https://www.scmp.com/business/article/3377729/hkmas-faster-payment-system-link-unionpay-global-payments-monday",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-11 08:19"
-  },
-  {
-    "title": "Digital Realty starts work on 14 MW data center in Malaysia",
-    "link": "https://www.techinasia.com/us-data-center-operator-digital-realty-enters-malaysia",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 08:19"
-  },
-  {
-    "title": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in edge AI",
-    "link": "https://www.scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-11 08:00"
-  },
-  {
-    "title": "Nscale weighs data center sale amid funding stall; Musk warns on neocloud outlook",
-    "link": "https://www.digitimes.com/news/a20261211PD231/uk-funding-data-center-elon-musk-financing.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 08:00"
-  },
-  {
-    "title": "Turning tech innovation into real-world impact at SWITCH 2026",
-    "link": "https://www.techinasia.com/turning-tech-innovation-realworld-impact-switch-2026",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 08:00"
-  },
-  {
-    "title": "Huawei Cloud deepens ecosystem collaboration in Asia Pacific to build an open agentic cloud",
-    "link": "https://e27.co/huawei-cloud-deepens-ecosystem-collaboration-in-asia-pacific-to-build-an-open-agentic-cloud-at-inspire-apac-2026-20261211/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-11 08:00"
-  },
-  {
-    "title": "Seagate says HDD orders locked in for next four quarters, price tests yet to find ceiling",
-    "link": "https://www.digitimes.com/news/a20261210VL205/seagate-price-data-data-center-cost.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 07:56"
-  },
-  {
-    "title": "China warns US against bills restricting chip and remote compute access",
-    "link": "https://www.digitimes.com/news/a20261211VL215/chips-data-technology-capacity.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 07:43"
-  },
-  {
-    "title": "Kokusai eyes new South Korean plant as Tokyo Electron expands R&amp;D",
-    "link": "https://www.digitimes.com/news/a20261211VL213/tokyo-electron-kokusai-plant-sk-hynix-equipment.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 07:31"
-  },
-  {
-    "title": "Taiwan's AIDC boom spreads islandwide as operators race for power and overseas clients",
-    "link": "https://www.digitimes.com/news/a20261211PD225/taiwan-aidc-training-demand-capacity.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 07:20"
-  },
-  {
-    "title": "DIGITIMES Insight: AI server multi-layer PCBs upgrade as HDI integration reshapes high-end board market",
-    "link": "https://www.digitimes.com/news/a20261209PD235/ai-server-pcb-hdi-high-end-2027.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-11 07:01"
   }
 ]
