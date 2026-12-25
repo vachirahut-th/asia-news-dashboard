@@ -1,5 +1,45 @@
 [
   {
+    "title": "These are the most active investors in Korea’s startups",
+    "link": "https://www.techinasia.com/active-investors-koreas-startups",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 09:00"
+  },
+  {
+    "title": "Repair and insurance obstacles challenge Chinese EV makers overseas",
+    "link": "https://www.scmp.com/business/china-business/article/3379261/repair-and-insurance-obstacles-challenge-chinese-ev-makers-overseas",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-25 08:00"
+  },
+  {
+    "title": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
+    "link": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-25 07:00"
+  },
+  {
+    "title": "Series SEA: Who’s investing in the region’s health startups?",
+    "link": "https://www.techinasia.com/top-sea-investors-health",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 07:00"
+  },
+  {
+    "title": "Hong Kong’s IPO wave spreads the wealth as donations to HKEX charity foundation surge",
+    "link": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-25 05:00"
+  },
+  {
     "title": "NewsLatest news from the BOT",
     "link": "https://www.bot.or.th/en/news-and-media/news.html",
     "source": "Bank of Thailand (BOT)",
@@ -190,6 +230,14 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-24 17:33"
+  },
+  {
+    "title": "2026 review: Who has been paying for inflation in consumer hardware?",
+    "link": "https://www.digitimes.com/news/a20261221VL218/2026-2020-inflation-launch-price.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 16:35"
   },
   {
     "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
@@ -448,12 +496,28 @@
     "published_at": "2026-12-24 06:00"
   },
   {
+    "title": "China's US$541mn indium phosphide bet on AI has a 'Beijing problem'",
+    "link": "https://www.digitimes.com/news/a20261224VL213/beijing-capacity-inp-data-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 05:55"
+  },
+  {
     "title": "Tesla&rsquo;s Optimus runs into physical AI&rsquo;s factory problem",
     "link": "https://www.digitimes.com/news/a20261223VL208/tesla-industrial-competition-optimus-manufacturing.html",
     "source": "Digitimes (Tech/Semicon)",
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-24 05:55"
+  },
+  {
+    "title": "MCU lead times stretch out, price pressure persists as AI servers, EVs power 2027 growth",
+    "link": "https://www.digitimes.com/news/a20261224PD218/mcu-2027-price-growth-demand.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 05:46"
   },
   {
     "title": "BOE reportedly wins Apple's approval to supply iPad Air OLED panels",
@@ -4734,69 +4798,5 @@
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-12-14 01:00"
-  },
-  {
-    "title": "Fall of the ‘aristocrats’: how surging supply sank China’s luxury fruit prices",
-    "link": "https://www.scmp.com/economy/china-economy/article/3377035/fall-aristocrats-how-surging-supply-sank-chinas-luxury-fruit-prices",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-14 01:00"
-  },
-  {
-    "title": "“Confidently wrong”: What SEA founders learnt after handing their businesses to AI agents",
-    "link": "https://e27.co/confidently-wrong-what-sea-founders-learnt-after-handing-their-businesses-to-ai-agents-20261209/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 01:00"
-  },
-  {
-    "title": "Can the next employee maintain the AI workflow?",
-    "link": "https://e27.co/can-the-next-employee-maintain-the-ai-workflow-20261129/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 01:00"
-  },
-  {
-    "title": "China’s Li Auto doubles down on in-house chip R&D as US curbs exports",
-    "link": "https://www.scmp.com/business/china-evs/article/3377815/chinas-li-auto-doubles-down-house-chip-rd-us-curbs-exports",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-14 00:00"
-  },
-  {
-    "title": "With high interest rates likely to persist, how will Asia-Pacific Reits fare next year?",
-    "link": "https://www.scmp.com/business/article/3377751/high-interest-rates-likely-persist-how-will-asia-pacific-reits-fare-next-year",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-13 23:00"
-  },
-  {
-    "title": "Beijing summons US carmakers on support for bill to ban Chinese cars, tech",
-    "link": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-13 11:06"
-  },
-  {
-    "title": "These are the most active investors in Malaysia’s startups",
-    "link": "https://www.techinasia.com/active-investors-malaysias-startups",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-13 11:00"
-  },
-  {
-    "title": "20 largest exits in Indonesia",
-    "link": "https://www.techinasia.com/20-largest-exits-indonesia",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-13 09:00"
   }
 ]
