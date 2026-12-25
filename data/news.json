@@ -1,5 +1,133 @@
 [
   {
+    "title": "NewsLatest news from the BOT",
+    "link": "https://www.bot.or.th/en/news-and-media/news.html",
+    "source": "Bank of Thailand (BOT)",
+    "category": "Official Stats/Policy",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 04:57"
+  },
+  {
+    "title": "SpeechesLatest Speeches of Governor, Deputy Governors and BOT Executive",
+    "link": "https://www.bot.or.th/en/news-and-media/speeches.html",
+    "source": "Bank of Thailand (BOT)",
+    "category": "Official Stats/Policy",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 04:57"
+  },
+  {
+    "title": "Activities and EventsEvents/Activities held by the BOT to strengthen relationships with stakeholders",
+    "link": "https://www.bot.or.th/en/news-and-media/activities.html",
+    "source": "Bank of Thailand (BOT)",
+    "category": "Official Stats/Policy",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 04:57"
+  },
+  {
+    "title": "Financial Institutions HolidayList of holidays for financial institutions and specialized financial institutions",
+    "link": "https://www.bot.or.th/en/financial-institutions-holiday.html",
+    "source": "Bank of Thailand (BOT)",
+    "category": "Official Stats/Policy",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 04:57"
+  },
+  {
+    "title": "Monetary PolicyMaintaining the price levels not to fluctuate too quickly in order to support the nation's sustainable economic development",
+    "link": "https://www.bot.or.th/en/our-roles/monetary-policy.html",
+    "source": "Bank of Thailand (BOT)",
+    "category": "Official Stats/Policy",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 04:57"
+  },
+  {
+    "title": "Monetary Policy Committee Meeting",
+    "link": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
+    "source": "Bank of Thailand (BOT)",
+    "category": "Official Stats/Policy",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 04:57"
+  },
+  {
+    "title": "Monetary Policy Publications",
+    "link": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-publication.html",
+    "source": "Bank of Thailand (BOT)",
+    "category": "Official Stats/Policy",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 04:57"
+  },
+  {
+    "title": "Location (Guide Map to Head Office) / Visiting the Bank",
+    "link": "https://www.boj.or.jp/en/about/outline/location/index.htm",
+    "source": "Bank of Japan (BOJ)",
+    "category": "Official Stats/Policy",
+    "region": "East Asia",
+    "published_at": "2026-12-25 04:57"
+  },
+  {
+    "title": "One steel certificate for two markets? Singapore should test it",
+    "link": "https://e27.co/one-steel-certificate-for-two-markets-singapore-should-test-it-20261217/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 03:00"
+  },
+  {
+    "title": "2026 review: How memory crunch is reshaping the phone market",
+    "link": "https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-25 02:55"
+  },
+  {
+    "title": "TSMC widens foundry lead as AI boom lifts rivals",
+    "link": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-25 02:55"
+  },
+  {
+    "title": "Hong Kong’s strong IPO market driving investment bank hiring spree: Robert Walters",
+    "link": "https://www.scmp.com/business/banking-finance/article/3379262/hong-kongs-strong-ipo-market-driving-investment-bank-hiring-spree-robert-walters",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-25 02:00"
+  },
+  {
+    "title": "Manufacturers already have the data they need, what they lack is the time to turn it into decisions",
+    "link": "https://e27.co/manufacturers-already-have-the-data-they-need-what-they-lack-is-the-time-to-turn-it-into-decisions-20261217/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 02:00"
+  },
+  {
+    "title": "Being present in an ecosystem is not the same as building something from it",
+    "link": "https://e27.co/being-present-in-an-ecosystem-is-not-the-same-as-building-something-from-it-20261224/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 01:03"
+  },
+  {
+    "title": "Hot or not: What SEA investors are betting on and what they’re ignoring",
+    "link": "https://www.techinasia.com/visual-story/funding-overview",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 00:00"
+  },
+  {
+    "title": "Evergrande’s downfall to HSBC expansion: our most read business stories in 2026",
+    "link": "https://www.scmp.com/business/banking-finance/article/3379257/evergrandes-downfall-hsbc-expansion-our-most-read-business-stories-2026",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-24 23:00"
+  },
+  {
     "title": "Head Office, Branches, and Overseas Offices",
     "link": "https://www.boj.or.jp/en/about/outline/location/map.htm",
     "source": "Bank of Japan (BOJ)",
@@ -256,12 +384,52 @@
     "published_at": "2026-12-24 07:00"
   },
   {
+    "title": "AWS Trainium 3 supply chain reports normal shipments despite Accton name appearing in BIS listing",
+    "link": "https://www.digitimes.com/news/a20261224PD221/accton-supply-chain-shipments-aws-taiwan.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 06:45"
+  },
+  {
+    "title": "Kioxia takes NAND flash into orbit, space-based AI exposes a new hardware bottleneck",
+    "link": "https://www.digitimes.com/news/a20261224VL216/hardware-kioxia-nand-flash-data-technology.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 06:30"
+  },
+  {
+    "title": "Injoinic's US$97mn bet on the optical chips China still lacks",
+    "link": "https://www.digitimes.com/news/a20261224VL215/chips-profit-management-revenue-lidar.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 06:30"
+  },
+  {
     "title": "Singapore to charge cloud firm Megaspeed over Nvidia chips",
     "link": "https://www.techinasia.com/singapore-names-inspector-probe-4-firms-chip-case",
     "source": "Tech in Asia",
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-24 06:27"
+  },
+  {
+    "title": "Wah Hong Industrial targets 2027 gains from high-speed PCB and AI thermal materials",
+    "link": "https://www.digitimes.com/news/a20261223PD224/materials-2027-wah-hong-pcb-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 06:20"
+  },
+  {
+    "title": "OpenAI's 2027 compute bill could reach US$90 billion, adding pressure to IPO",
+    "link": "https://www.digitimes.com/news/a20261224VL219/openai-2027-revenue-ipo-capacity.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 06:19"
   },
   {
     "title": "SpaceX projected to buy $250b of Nvidia AI chips in 2027",
@@ -278,6 +446,14 @@
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-12-24 06:00"
+  },
+  {
+    "title": "Tesla&rsquo;s Optimus runs into physical AI&rsquo;s factory problem",
+    "link": "https://www.digitimes.com/news/a20261223VL208/tesla-industrial-competition-optimus-manufacturing.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-24 05:55"
   },
   {
     "title": "BOE reportedly wins Apple's approval to supply iPad Air OLED panels",
@@ -4622,181 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-13 09:00"
-  },
-  {
-    "title": "Green SM expands e-taxi services to 6 Indonesian markets",
-    "link": "https://www.techinasia.com/vietnams-green-sm-launches-electric-taxi-driver-rental-plan",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-13 08:52"
-  },
-  {
-    "title": "Can Hongkong Land’s US$1 billion Landmark overhaul defend its Central rental empire?",
-    "link": "https://www.scmp.com/business/companies/article/3377816/can-hongkong-lands-us1-billion-landmark-overhaul-defend-its-central-rental-empire",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-13 08:00"
-  },
-  {
-    "title": "China’s top-funded tech companies in the last decade",
-    "link": "https://www.techinasia.com/visual-story/chinas-topfunded-tech-companies-decade",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-13 07:00"
-  },
-  {
-    "title": "Mapping the players dominating China’s cleantech space",
-    "link": "https://www.techinasia.com/visual-story/mapping-chinas-leading-cleantech-players",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-13 04:00"
-  },
-  {
-    "title": "Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks",
-    "link": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-13 03:00"
-  },
-  {
-    "title": "India tightens SIM-linking rules for messaging apps from 2027",
-    "link": "https://www.techinasia.com/whatsapp-time-india-username-plan",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-13 02:11"
-  },
-  {
-    "title": "Huawei’s Ascend AI shipments exceed 1 million in 2026",
-    "link": "https://www.techinasia.com/huawei-opens-10000npu-access-ai-developers",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-13 02:11"
-  },
-  {
-    "title": "Mapping the AI startups making waves in Japan",
-    "link": "https://www.techinasia.com/visual-story/mapping-japans-leading-ai-startups",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-13 02:00"
-  },
-  {
-    "title": "Why hotel investors remain bullish on Asia despite surging fuel costs",
-    "link": "https://www.scmp.com/business/article/3377743/why-hotel-investors-remain-bullish-asia-despite-surging-fuel-costs",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-13 00:00"
-  },
-  {
-    "title": "US AI assistant startup Instinct launches standalone app",
-    "link": "https://www.techinasia.com/amd-meta-partner-on-6gw-ai-gpu-deal",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 09:13"
-  },
-  {
-    "title": "20 largest exits in India",
-    "link": "https://www.techinasia.com/20-largest-exits-india",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 09:00"
-  },
-  {
-    "title": "New York mayor’s tax-the-rich rally gives tailwind to Hong Kong’s wealth ambitions",
-    "link": "https://www.scmp.com/business/money/wealth/article/3377711/new-york-mayors-tax-rich-rally-gives-tailwind-hong-kongs-wealth-ambitions",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-12 08:00"
-  },
-  {
-    "title": "Indonesia’s top-funded tech companies in the last decade",
-    "link": "https://www.techinasia.com/visual-story/indonesias-topfunded-tech-companies-decade",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-12 07:00"
-  },
-  {
-    "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
-    "link": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:20"
-  },
-  {
-    "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
-    "link": "https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:20"
-  },
-  {
-    "title": "OpenAI enters China for hardware, not ChatGPT",
-    "link": "https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:19"
-  },
-  {
-    "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
-    "link": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:19"
-  },
-  {
-    "title": "Open-cell monitor panels edge up while notebook panels slip in December",
-    "link": "https://www.digitimes.com/news/a20261211VL210/monitor-lcd-panel-2026-panel-tv.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:19"
-  },
-  {
-    "title": "Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute",
-    "link": "https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:18"
-  },
-  {
-    "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
-    "link": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:18"
-  },
-  {
-    "title": "Taiyo Yuden targets AI MLCC demand with new Malaysia plant slated for FY28",
-    "link": "https://www.digitimes.com/news/a20261211PD233/demand-taiyo-yuden-mlcc-plant-2026.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:18"
-  },
-  {
-    "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
-    "link": "https://www.digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-12 06:17"
   }
 ]
