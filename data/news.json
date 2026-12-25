@@ -1,5 +1,21 @@
 [
   {
+    "title": "Interview: Foxconn partners with SolidEdge Solution on semi-solid batteries and materials",
+    "link": "https://www.digitimes.com/news/a20261221PD237/foxconn-battery--charging-design-demand-lithium-materials.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-25 17:36"
+  },
+  {
+    "title": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
+    "link": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-25 17:21"
+  },
+  {
     "title": "These are the most active investors in Korea’s startups",
     "link": "https://www.techinasia.com/active-investors-koreas-startups",
     "source": "Tech in Asia",
@@ -4782,21 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-14 02:00"
-  },
-  {
-    "title": "OpenAI explores AI data center investments in India’s Telangana",
-    "link": "https://www.techinasia.com/openai-expands-aws-partnership-cyber-models-ai-tools",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 01:15"
-  },
-  {
-    "title": "China Evergrande’s long unravelling continues as EV unit kicked off Hong Kong exchange",
-    "link": "https://www.scmp.com/business/companies/article/3377883/china-evergrandes-long-unravelling-continues-ev-unit-kicked-hong-kong-exchange",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-14 01:00"
   }
 ]
