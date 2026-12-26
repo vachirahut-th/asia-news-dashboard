@@ -1,5 +1,93 @@
 [
   {
+    "title": "These are the most active investors in Israel’s startups",
+    "link": "https://www.techinasia.com/active-investors-israels-startups",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-26 09:00"
+  },
+  {
+    "title": "Foreign marques are gaining ground in China’s EV war. Can the costly comeback last?",
+    "link": "https://www.scmp.com/business/china-evs/article/3378434/foreign-marques-are-gaining-ground-chinas-ev-war-can-costly-comeback-last",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-26 08:00"
+  },
+  {
+    "title": "Series SEA: Who’s investing in the region’s SaaS startups?",
+    "link": "https://www.techinasia.com/top-sea-investors-saas",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-26 07:00"
+  },
+  {
+    "title": "South Korea probes suspected AI-assisted customs hack",
+    "link": "https://www.techinasia.com/coupang-expands-taiwan-ai-logistics-to-reach-70-coverage",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-26 06:54"
+  },
+  {
+    "title": "2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027",
+    "link": "https://www.digitimes.com/news/a20261209VL236/anthropic-spacex-openai-2026-xai.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-26 05:15"
+  },
+  {
+    "title": "Column: What should the body of physical AI look like?",
+    "link": "https://www.digitimes.com/news/a20261223PD210/robot-2026-startup.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-26 05:15"
+  },
+  {
+    "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+    "link": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-26 05:15"
+  },
+  {
+    "title": "Analysis: Power, not chips, may be America's next AI bottleneck",
+    "link": "https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-26 05:15"
+  },
+  {
+    "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
+    "link": "https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-26 05:15"
+  },
+  {
+    "title": "Tsang Yow's Malaysia plant to begin shipments in 1Q27",
+    "link": "https://www.digitimes.com/news/a20261224PD203/tsang-yow-plant-shipments-equipment-automotive.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-26 05:14"
+  },
+  {
+    "title": "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
+    "link": "https://www.scmp.com/business/companies/article/3379301/global-competition-share-chinas-glp-1-market-set-heat-2027-report-says",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-26 05:00"
+  },
+  {
     "title": "China to fast-track rules on legal data use for AI training",
     "link": "https://www.techinasia.com/airelated-job-postings-rise-32-malaysia-jobstreet",
     "source": "Tech in Asia",
@@ -4710,93 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-14 05:38"
-  },
-  {
-    "title": "Taiwan launches ETS pilot platform with TSMC, UMC, and ASE among initial participants",
-    "link": "https://www.digitimes.com/news/a20261214PD207/taiwan-umc-tsmc-ase-2027.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-14 05:32"
-  },
-  {
-    "title": "Kling AI fuels SEA deep tech funding surge to $4.5b",
-    "link": "https://www.techinasia.com/hong-kongs-kuaishou-eyes-2b-kling-ai-spinoff",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 05:17"
-  },
-  {
-    "title": "SDC wins US appeal upholding key OLED patent challenged by Chinese panel makers",
-    "link": "https://www.digitimes.com/news/a20261214PD227/sdc-patent-panel-tcl-technology.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-14 05:04"
-  },
-  {
-    "title": "In its South Korean venture, China’s Zeekr seeks a spot in the luxury car market",
-    "link": "https://www.scmp.com/business/china-evs/article/3377955/its-south-korean-venture-chinas-zeekr-seeks-spot-luxury-car-market",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-14 05:00"
-  },
-  {
-    "title": "Samsung eyes stake in South Korean AI chipmaker Rebellions",
-    "link": "https://www.digitimes.com/news/a20261214VL207/samsung-investment-packaging-data-center-funding.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-14 04:34"
-  },
-  {
-    "title": "A hawkish Fed, 3 central banks, and 1 fragile Bitcoin bounce",
-    "link": "https://e27.co/a-hawkish-fed-3-central-banks-and-1-fragile-bitcoin-bounce-20261214/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 04:30"
-  },
-  {
-    "title": "EverBot brings AI care robots from hospitals to homes",
-    "link": "https://www.digitimes.com/news/a20261214PD225/healthcare-robot-medical-hospital-data.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-14 04:29"
-  },
-  {
-    "title": "Global aerospace supply chain recovery remains elusive as Taiwan firms seek new opportunities",
-    "link": "https://www.digitimes.com/news/a20261214PD223/supply-chain-demand-taiwan-recovery-aircraft.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-14 04:23"
-  },
-  {
-    "title": "Memory module makers face tougher 2027 after 2026 boom",
-    "link": "https://www.digitimes.com/news/a20261214PD220/2026-2027-revenue-demand-market.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-14 04:13"
-  },
-  {
-    "title": "China’s startup funding, as explained in charts",
-    "link": "https://www.techinasia.com/visual-story/capital-china-chinas-funding-landscape",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 04:00"
-  },
-  {
-    "title": "What AI changed for a business with no developer and no marketing team",
-    "link": "https://e27.co/what-ai-changed-for-a-business-with-no-developer-and-no-marketing-team-20261202/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 04:00"
   }
 ]
