@@ -1,5 +1,53 @@
 [
   {
+    "title": "China to fast-track rules on legal data use for AI training",
+    "link": "https://www.techinasia.com/airelated-job-postings-rise-32-malaysia-jobstreet",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-26 04:27"
+  },
+  {
+    "title": "Alibaba aligns 1688, Alibaba.com for global trade",
+    "link": "https://www.techinasia.com/alibabas-taobao-revamps-crossborder-shopping-ai-tools",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-26 03:42"
+  },
+  {
+    "title": "Why Hong Kong-based expats are looking to build up overseas property portfolios",
+    "link": "https://www.scmp.com/business/article/3379304/why-hong-kong-based-expats-are-looking-build-overseas-property-portfolios",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-26 02:00"
+  },
+  {
+    "title": "Who’s investing in India’s AI startups?",
+    "link": "https://www.techinasia.com/whos-investing-indias-ai-startups",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-26 02:00"
+  },
+  {
+    "title": "Trump to sign bill curbing China’s access to US AI chips",
+    "link": "https://www.techinasia.com/dutch-ai-chip-startup-axelera-seeks-400m-funding",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-25 23:56"
+  },
+  {
+    "title": "Wall St and European financial CEOs adopt Chinese names to build trust with Beijing",
+    "link": "https://www.scmp.com/business/banking-finance/article/3374004/wall-st-and-european-financial-ceos-adopt-chinese-names-build-trust-beijing",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-25 23:00"
+  },
+  {
     "title": "Interview: Foxconn partners with SolidEdge Solution on semi-solid batteries and materials",
     "link": "https://www.digitimes.com/news/a20261221PD237/foxconn-battery--charging-design-demand-lithium-materials.html",
     "source": "Digitimes (Tech/Semicon)",
@@ -4750,53 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-14 04:00"
-  },
-  {
-    "title": "Tool first, problem later: The mistake I’ve now watched twice over the last decade",
-    "link": "https://e27.co/tool-first-problem-later-the-mistake-ive-now-watched-twice-over-the-last-decade-20261206/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 04:00"
-  },
-  {
-    "title": "This startup makes coffee and cocoa flavors using fermentation",
-    "link": "https://www.techinasia.com/startup-coffee-cocoa-flavors-fermentation",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 03:00"
-  },
-  {
-    "title": "What 1,400 MindCandies taught me about being wrong",
-    "link": "https://e27.co/what-1400-mindcandies-taught-me-about-being-wrong-20261206/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 03:00"
-  },
-  {
-    "title": "NTT Data, Soft Space roll out tap-to-pay ordering in Malaysia",
-    "link": "https://www.techinasia.com/ntt-data-htx-team-ai-forensics-lab",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 02:35"
-  },
-  {
-    "title": "How Nvidia blew its KYC: an inside look",
-    "link": "https://www.techinasia.com/nvidia-blew-kyc",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 02:00"
-  },
-  {
-    "title": "Mapping the players sweeping Korea’s cleantech space",
-    "link": "https://www.techinasia.com/visual-story/mapping-koreas-notable-cleantech-players",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-14 02:00"
   }
 ]
