@@ -1,5 +1,173 @@
 [
   {
+    "title": "From family businesses to AI start-ups, Hong Kong’s women entrepreneurs forge new paths",
+    "link": "https://www.scmp.com/presented/business/topics/golden-bauhinia-women-entrepreneurs/article/3377677/family-businesses-ai-start-ups-hong-kongs-women-entrepreneurs-forge-new-paths",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-28 16:00"
+  },
+  {
+    "title": "Singapore charges Megaspeed, but not with smuggling chips",
+    "link": "https://e27.co/singapore-charges-megaspeed-but-not-with-smuggling-chips-20261228/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-28 15:51"
+  },
+  {
+    "title": "Why some star CEOs get away with breaking the rules",
+    "link": "https://www.scmp.com/opinion/world-opinion/article/3379167/why-some-star-ceos-get-away-breaking-rules",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-28 12:30"
+  },
+  {
+    "title": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
+    "link": "https://www.scmp.com/business/article/3379505/banks-expected-battle-business-hong-kong-mortgage-refinancing-registrations-rise",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-28 10:00"
+  },
+  {
+    "title": "China’s state banks step up defenses against AI, quantum threats",
+    "link": "https://www.techinasia.com/us-financial-sector-on-alert-over-potential-cyberattacks",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-28 09:36"
+  },
+  {
+    "title": "‘Unplug the internet’: Chinese firms scramble to halt cyberattacks on bank payment links",
+    "link": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-28 09:01"
+  },
+  {
+    "title": "Starbucks opens more Xinjiang stores as China’s coffee competition heats up",
+    "link": "https://www.scmp.com/business/companies/article/3379479/starbucks-opens-more-xinjiang-stores-chinas-coffee-competition-heats",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-28 09:00"
+  },
+  {
+    "title": "These are the most active investors in Southeast Asia’s startups",
+    "link": "https://www.techinasia.com/top-venture-capital-southeast-asia",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-28 09:00"
+  },
+  {
+    "title": "Xpeng unveils chip unit Xenith to sell Turing AI chips, targets autonomous heavy-duty transport",
+    "link": "https://www.digitimes.com/news/a20261228VL219/chips-supplier-software-industrial-business.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-28 08:35"
+  },
+  {
+    "title": "Samsung Display patent filing proposes replacing cover glass with dual-layer films",
+    "link": "https://www.digitimes.com/news/a20261228PD225/sdc-cover-glass-patent-panel-technology.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-28 08:20"
+  },
+  {
+    "title": "Singapore charges Megaspeed over $162m Nvidia server transfers",
+    "link": "https://www.techinasia.com/singapore-charges-megaspeed-us162m-nvidia-server-transfers",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-28 08:06"
+  },
+  {
+    "title": "Hong Kong to target tech firms, Southeast Asian companies for listings in 2027: minister",
+    "link": "https://www.scmp.com/business/banking-finance/article/3379539/hong-kong-target-tech-firms-southeast-asian-companies-listings-2027-minister",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-28 08:00"
+  },
+  {
+    "title": "China's first AI law leaves its most important term undefined",
+    "link": "https://www.digitimes.com/news/a20261228VL223/beijing.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-28 07:59"
+  },
+  {
+    "title": "Google adds cryptographic safeguards to Gemini's Carbon and Neon models",
+    "link": "https://www.digitimes.com/news/a20261228PD220/google-gemini-deepmind-cybersecurity-anthropic.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-28 07:53"
+  },
+  {
+    "title": "Taiwan expands trade show subsidies to help companies enter global markets",
+    "link": "https://www.digitimes.com/news/a20261223PD236/taiwan-poland-budget-expansion.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-28 07:26"
+  },
+  {
+    "title": "BYD software update gives 3 million cars independent navigation on Chinese streets",
+    "link": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-28 07:24"
+  },
+  {
+    "title": "20 largest exits in SEA",
+    "link": "https://www.techinasia.com/20-largest-exits-sea",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-28 07:00"
+  },
+  {
+    "title": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
+    "link": "https://www.digitimes.com/news/a20261228VL217/sk-hynix-taiwan-tsmc-hbm-development.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-28 06:20"
+  },
+  {
+    "title": "Trump warns new chip control law could lead to war; Acer founder criticizes US 'winner-take-all' mindset",
+    "link": "https://www.digitimes.com/news/a20261228PD224/war-taiwan-donald-trump-stan-shih-chips.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-28 06:01"
+  },
+  {
+    "title": "Tesla's first private Cybercab delivery puts asset-light robotaxi model to the test",
+    "link": "https://www.digitimes.com/news/a20261228PD208/tesla-robotaxi-ceo-elon-musk-austin.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-28 05:55"
+  },
+  {
+    "title": "IFlytek subsidiary takes stake in Chinese AI company",
+    "link": "https://www.techinasia.com/china-plans-standards-ai-token-pricing-quality",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-28 05:52"
+  },
+  {
     "title": "US chip restrictions on Beijing sink Hong Kong stocks and upend China market rebound",
     "link": "https://www.scmp.com/business/china-business/article/3379508/us-chip-restrictions-beijing-sink-hong-kong-stocks-and-upend-china-market-rebound",
     "source": "SCMP - Economy",
@@ -4630,173 +4798,5 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-16 02:34"
-  },
-  {
-    "title": "Machan International targets AI racks, drone charging cabinets amid emerging-market debut",
-    "link": "https://www.digitimes.com/news/a20261216PD205/revenue-equipment-2025-taiwan-commercial.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-16 02:33"
-  },
-  {
-    "title": "Taiwan's LEO satellite supply chain moves upmarket as connectivity expands into computing",
-    "link": "https://www.digitimes.com/news/a20261216PD215/leo-supply-chain-technology-satellite-communications-market.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-16 02:29"
-  },
-  {
-    "title": "DNP signs MOU with humanoid robot startup ATOM to co-develop physical AI, robot materials, security",
-    "link": "https://www.digitimes.com/news/a20261216PR201/dai-nippon-printing-startup-robot-materials-security.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-16 02:24"
-  },
-  {
-    "title": "Can Singapore keep Sea’s GPUs busy?",
-    "link": "https://www.techinasia.com/can-singapore-keep-seas-gpus-busy",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 02:00"
-  },
-  {
-    "title": "These funds have not invested in SEA in the past year",
-    "link": "https://www.techinasia.com/funds-have-not-invested-in-sea-12-months",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 02:00"
-  },
-  {
-    "title": "Tesla’s real advantage in robots may begin after production starts",
-    "link": "https://e27.co/teslas-real-advantage-in-robots-may-begin-after-production-starts-20261215/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 02:00"
-  },
-  {
-    "title": "TikTok US faces scrutiny over ByteDance’s influence",
-    "link": "https://www.techinasia.com/tiktoks-unit-seeks-multiple-gigawatts-computing-power",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 01:57"
-  },
-  {
-    "title": "Greenoaks leads $200m round in AI testing startup Irregular",
-    "link": "https://www.techinasia.com/googles-gemini-hacked-3-companies-security-tests",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 01:38"
-  },
-  {
-    "title": "Qualcomm acquires Stellantis’ self-driving unit aiMotive",
-    "link": "https://www.techinasia.com/qualcomm-q3-revenue-falls-4-auto-chip-sales-jump-61",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 01:25"
-  },
-  {
-    "title": "Coinbase to list 57 perpetual futures on US stocks, ETFs",
-    "link": "https://www.techinasia.com/coinbase-expands-india-offering-imps-acces",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 01:12"
-  },
-  {
-    "title": "The contract mistake that cost my startup its momentum",
-    "link": "https://www.techinasia.com/contract-mistake-cost-startup-momentum",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 01:00"
-  },
-  {
-    "title": "The best lawyer for you may be on page four of Google. The Lawyer Guide wants to fix that",
-    "link": "https://e27.co/the-best-lawyer-for-you-may-be-on-page-four-of-google-the-lawyer-guide-wants-to-fix-that-20261211/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 01:00"
-  },
-  {
-    "title": "My own AI caught my startup padding its signals, and most AI products are doing the same",
-    "link": "https://e27.co/my-own-ai-caught-my-startup-padding-its-signals-and-most-ai-products-are-doing-the-same-20261215/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 01:00"
-  },
-  {
-    "title": "Nvidia backs Oracle’s $15.7b equipment financing: reports",
-    "link": "https://www.techinasia.com/oracle-chairman-larry-ellison-drops-plan-sell-shares",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-16 00:50"
-  },
-  {
-    "title": "China’s securities regulator launches probe into solar power tycoon Zhu Gongshan",
-    "link": "https://www.scmp.com/business/china-business/article/3378216/chinas-securities-regulator-launches-probe-solar-power-tycoon-zhu-gongshan",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-16 00:00"
-  },
-  {
-    "title": "Bulk homebuyers flock to select Hong Kong new launches for steady rental returns",
-    "link": "https://www.scmp.com/business/banking-finance/article/3378184/bulk-homebuyers-flock-select-hong-kong-new-launches-steady-rental-returns",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-16 00:00"
-  },
-  {
-    "title": "US fried chicken chain Popeyes ramps up China expansion with 17 new stores in December",
-    "link": "https://www.scmp.com/business/china-business/article/3378160/us-fried-chicken-chain-popeyes-ramps-china-expansion-17-new-stores-december",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-15 23:00"
-  },
-  {
-    "title": "The Live Conversation: How culture, sports and design drive long-term growth",
-    "link": "https://www.scmp.com/presented/business/topics/remarketing/article/3377584/live-conversation-how-culture-sports-and-design-drive-long-term-growth",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-15 23:00"
-  },
-  {
-    "title": "Trump’s oil-for-fuels swap with China would be a win-win, analysts say",
-    "link": "https://www.scmp.com/economy/china-economy/article/3378163/trumps-oil-fuels-swap-china-would-be-win-win-analysts-say",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-15 13:00"
-  },
-  {
-    "title": "ICC partners with HKMA to set up trade finance hub in Hong Kong",
-    "link": "https://www.scmp.com/business/banking-finance/article/3378180/icc-partners-hkma-set-trade-finance-hub-hong-kong",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-15 10:30"
-  },
-  {
-    "title": "Hong Kong Gold Exchange enlists Ant Bank Macau chairman ahead of digital platform roll-out",
-    "link": "https://www.scmp.com/business/commodities/article/3378155/hong-kong-gold-exchange-enlists-ant-bank-macau-chairman-ahead-digital-platform-roll-out",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-15 09:00"
   }
 ]
