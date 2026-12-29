@@ -1,5 +1,13 @@
 [
   {
+    "title": "Haote Energy Saving set to launch Hong Kong’s first IPO of 2027: sources",
+    "link": "https://www.scmp.com/business/banking-finance/article/3379703/chinas-haote-energy-saving-set-launch-hong-kongs-first-ipo-2027-sources",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-29 12:25"
+  },
+  {
     "title": "Hong Kong home prices fall for second straight month in November as rents hit record high",
     "link": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high",
     "source": "SCMP - Economy",
@@ -136,6 +144,30 @@
     "published_at": "2026-12-29 06:55"
   },
   {
+    "title": "Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China",
+    "link": "https://www.digitimes.com/news/a20261229VL208/usa-chips-supply-chain-asia-mexico-taiwan.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-29 06:36"
+  },
+  {
+    "title": "Nvidia to launch 2T-parameter Nemotron model in 2027",
+    "link": "https://www.digitimes.com/news/a20261229PD224/2027-launch-flagship-efficiency.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-29 06:32"
+  },
+  {
+    "title": "Samsung Electro-Mechanics reportedly passes Broadcom's glass substrate test",
+    "link": "https://www.digitimes.com/news/a20261229VL214/semco-broadcom-glass-substrate-production.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-29 06:25"
+  },
+  {
     "title": "SK On delays $1.1b battery plant over weak EV demand",
     "link": "https://www.techinasia.com/korean-battery-firms-face-us-pressure-as-ev-plans-slow",
     "source": "Tech in Asia",
@@ -160,6 +192,14 @@
     "published_at": "2026-12-29 05:47"
   },
   {
+    "title": "Global server shipment forecast, 2027 and beyond",
+    "link": "https://www.digitimes.com/news/a20261222RS400/server-shipments-forecast-2027.html?chid=2",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-29 04:28"
+  },
+  {
     "title": "Endowus says client data stolen via security vendor hack",
     "link": "https://www.techinasia.com/sg-wealthtech-platforms-chase-growth-fractional-investing",
     "source": "Tech in Asia",
@@ -174,6 +214,38 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-29 04:00"
+  },
+  {
+    "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
+    "link": "https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-29 03:55"
+  },
+  {
+    "title": "Taiwan outlines three 6G research priorities as networks evolve to serve AI agents",
+    "link": "https://www.digitimes.com/news/a20261229PD217/taiwan-6g-nstc-communications-development.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-29 03:50"
+  },
+  {
+    "title": "SiPh nears electric-to-optical milestone, ASE eyes 2027 supply chain",
+    "link": "https://www.digitimes.com/news/a20261229PD214/siph-silicon-ase-photonics-supply-chain.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-29 03:35"
+  },
+  {
+    "title": "China Mobile Beijing's Moore Threads-powered AI data center reaches full load in its first month of operation",
+    "link": "https://www.digitimes.com/news/a20261229PD213/gpu-china-mobile-beijing-data-center-training.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-29 03:28"
   },
   {
     "title": "20 fresh tech and startup jobs in Asia this week",
@@ -350,6 +422,22 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-29 00:18"
+  },
+  {
+    "title": "JCB, Google Cloud team up to explore AI agent payments",
+    "link": "https://www.techinasia.com/fiuu-brings-apple-tap-to-pay-on-iphone-to-malaysia",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-29 00:13"
+  },
+  {
+    "title": "The hidden alliances between Southeast Asia’s VCs, uncovered",
+    "link": "https://www.techinasia.com/visual-story/dynamics-southeast-asias-coinvestment-alliance-vc-landscape",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2026-12-29 00:00"
   },
   {
     "title": "Hong Kong jewellery tycoon’s wife unloads Regalia Bay property at 15% loss",
@@ -4710,93 +4798,5 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-17 00:44"
-  },
-  {
-    "title": "Databricks raises $4b as annualized revenue tops $8b",
-    "link": "https://www.techinasia.com/databricks-raised-5b-190b-valuation",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-17 00:37"
-  },
-  {
-    "title": "OpenAI, Meta, DeepSeek face four-state AI safety lawsuit",
-    "link": "https://www.techinasia.com/openai-rolls-out-chatgpt-safeguards-over-violent-chats",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-17 00:36"
-  },
-  {
-    "title": "Chinese AI drug firm XtalPi takes lab platform to S Korea",
-    "link": "https://www.techinasia.com/china-eyes-first-ai-designed-drug-approval-by-2026",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-17 00:34"
-  },
-  {
-    "title": "China draws $34.6b in AI, software investment in 2026",
-    "link": "https://www.techinasia.com/ai-megarounds-put-corporate-investors-drivers-seat",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-17 00:31"
-  },
-  {
-    "title": "A contract error that stalled a startup",
-    "link": "https://www.techinasia.com/a-contract-error-that-stalled-a-startup",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-17 00:30"
-  },
-  {
-    "title": "Nykaa buys 55% of Deepika Padukone’s skincare brand",
-    "link": "https://www.techinasia.com/indias-nykaa-targets-high20-gmv-growth-q4",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-17 00:25"
-  },
-  {
-    "title": "Tracking startup closures across Southeast Asia",
-    "link": "https://www.techinasia.com/visual-story/startup-failures-closures-southeast-asia",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-17 00:00"
-  },
-  {
-    "title": "Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey",
-    "link": "https://www.scmp.com/business/markets/article/3378345/hang-seng-index-expected-hit-27000-points-end-2027-survey",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-17 00:00"
-  },
-  {
-    "title": "Pop Mart to open Fifth Avenue flagship, betting big on US expansion amid cooling demand",
-    "link": "https://www.scmp.com/business/china-business/article/3378307/pop-mart-open-fifth-avenue-flagship-betting-big-us-expansion-amid-cooling-demand",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-16 23:00"
-  },
-  {
-    "title": "AI server tracker: CCL, ASIC services account for 70% of revenue growth among 13 Taiwan suppliers",
-    "link": "https://www.digitimes.com/news/a20261215VL222/asic-ccl-revenue-growth-taiwan-monthly-tracker.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-16 18:37"
-  },
-  {
-    "title": "TSMC raises 2nm SRAM cell current by 7% as A14 advances",
-    "link": "https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-16 17:05"
   }
 ]
