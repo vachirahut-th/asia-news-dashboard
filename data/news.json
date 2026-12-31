@@ -1,5 +1,93 @@
 [
   {
+    "title": "From green advocacy to stargazing: Delta founder Bruce Cheng's legacy of giving back",
+    "link": "https://www.digitimes.com/news/a20261231PD233/delta-electronics-chairman-taiwan-taipei-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 09:34"
+  },
+  {
+    "title": "Sharon AI lands US$920 million GPU deal after US export curbs",
+    "link": "https://www.digitimes.com/news/a20261231VL230/gpu-capacity-stark.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 09:26"
+  },
+  {
+    "title": "Mainland China, Hong Kong stocks end bruising year after stimulus hopes fade. What’s next?",
+    "link": "https://www.scmp.com/business/china-business/article/3379834/mainland-china-hong-kong-stocks-end-bruising-year-after-stimulus-hopes-fade-whats-next",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-31 09:00"
+  },
+  {
+    "title": "Trump reportedly signs 15-year US ban on Chinese cars",
+    "link": "https://www.digitimes.com/news/a20261231VL227/donald-trump-automotive-hardware-technology-software.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 08:37"
+  },
+  {
+    "title": "Thailand seeks US talks as AI chip shipments stall",
+    "link": "https://www.digitimes.com/news/a20261231VL226/shipments-data-center-chips-investment-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 08:13"
+  },
+  {
+    "title": "SCMP Plus previews what’s ahead in 2027",
+    "link": "https://www.scmp.com/plus/news/china/politics/article/3376731/scmp-plus-previews-whats-ahead-2027",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-31 08:00"
+  },
+  {
+    "title": "Nvidia employee was 'paid off', Supermicro shareholder suit alleges",
+    "link": "https://www.digitimes.com/news/a20261231VL224/nvidia-supermicro-data-sales-region.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 07:24"
+  },
+  {
+    "title": "‘A new set of eyes’: crypto-asset reporting rules to take effect in Hong Kong",
+    "link": "https://www.scmp.com/business/cryptocurrency/article/3379878/new-set-eyes-crypto-asset-reporting-rules-take-effect-hong-kong",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-31 07:00"
+  },
+  {
+    "title": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+    "link": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-31 07:00"
+  },
+  {
+    "title": "Bruce Cheng, who built Delta Electronics into the world's top power supply maker, dies at 92",
+    "link": "https://www.digitimes.com/news/a20261231VL225/delta-electronics-chairman-2024-2012-management.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 06:52"
+  },
+  {
+    "title": "AWS hikes Nvidia B200 reservation rates by 10%",
+    "link": "https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 06:20"
+  },
+  {
     "title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
     "link": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
     "source": "SCMP - Economy",
@@ -94,6 +182,14 @@
     "category": "Technology",
     "region": "Southeast Asia",
     "published_at": "2026-12-31 03:00"
+  },
+  {
+    "title": "Fujitsu plans JPY300 billion quantum computing investment, seeks government help to build demand",
+    "link": "https://www.digitimes.com/news/a20261231VL206/fujitsu-government-quantum-computing-investment-demand.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 02:59"
   },
   {
     "title": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
@@ -4702,101 +4798,5 @@
     "category": "Economy",
     "region": "China/East Asia",
     "published_at": "2026-12-18 06:53"
-  },
-  {
-    "title": "AI reshapes telecom networks with rising traffic and low-latency demands",
-    "link": "https://www.digitimes.com/news/a20261218PD220/telecom-mobile-development-5g-ai-applications.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 06:45"
-  },
-  {
-    "title": "Four US states launch lawsuit against frontier model makers over AI safety",
-    "link": "https://www.digitimes.com/news/a20261218VL219/lawsuit-development-openai-cybersecurity-anthropic.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 06:40"
-  },
-  {
-    "title": "Micron's memory paradox: Why more factories may not end the DRAM shortage",
-    "link": "https://www.digitimes.com/news/a20261218VL216/micron-dram-manufacturing-capacity-technology.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 06:17"
-  },
-  {
-    "title": "Micron's US$172 billion bet on a memory market that no longer plays by old rules",
-    "link": "https://www.digitimes.com/news/a20261218VL211/micron-market-demand-earnings-data.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 06:06"
-  },
-  {
-    "title": "Samsung says KV cache demand could rise 150% a year",
-    "link": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 05:46"
-  },
-  {
-    "title": "Hong Kong banks add overseas QR payments through UnionPay",
-    "link": "https://www.techinasia.com/indonesia-china-launch-crossborder-qr-payments-alipay",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 05:25"
-  },
-  {
-    "title": "Nomura out to capitalise on Hong Kong IPO rebound by hiring BNP Paribas’ Parekh: sources",
-    "link": "https://www.scmp.com/business/banking-finance/article/3378551/nomura-out-capitalise-hong-kong-ipo-rebound-hiring-pnb-paribas-parekh-sources",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-18 05:00"
-  },
-  {
-    "title": "Samsung Electro-Mechanics, LG Innotek bet US$7.3 billion on AI chip substrates",
-    "link": "https://www.digitimes.com/news/a20261218VL217/semco-lg-innotek-substrate-production-capacity.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 04:45"
-  },
-  {
-    "title": "Alibaba's AI model service revenue run rate tops CNY30 billion on HappyWan launch",
-    "link": "https://www.digitimes.com/news/a20261218VL202/alibaba-revenue-launch-qwen-2027.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 04:29"
-  },
-  {
-    "title": "Singapore VC Antares Ventures forms energy advisory council",
-    "link": "https://www.techinasia.com/meet-cleantech-innovators-helping-cut-emissions-recycle-water",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 04:10"
-  },
-  {
-    "title": "Udaan narrows its focus to find profitability",
-    "link": "https://www.techinasia.com/udaan-narrows-focus-find-profitability",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 04:05"
-  },
-  {
-    "title": "India’s startup funding, as explained in charts",
-    "link": "https://www.techinasia.com/visual-story/capital-india-indias-funding-landscape",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 04:00"
   }
 ]
