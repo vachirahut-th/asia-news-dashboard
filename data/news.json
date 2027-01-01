@@ -1,5 +1,77 @@
 [
   {
+    "title": "Access is not progress and movement is not momentum, my two lessons from 2026",
+    "link": "https://e27.co/access-is-not-progress-and-movement-is-not-momentum-my-two-lessons-from-2026-20261224/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2027-01-01 01:00"
+  },
+  {
+    "title": "The top lenders to SEA’s and India’s tech companies",
+    "link": "https://www.techinasia.com/visual-story/top-lenders-sea-india-tech-companies",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2027-01-01 00:00"
+  },
+  {
+    "title": "Golden hour: HKGX chairman says exchange can bridge mainland refineries, global firms",
+    "link": "https://www.scmp.com/business/commodities/article/3379947/golden-hour-hkgx-chairman-says-exchange-can-bridge-mainland-refineries-global-firms",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-31 23:30"
+  },
+  {
+    "title": "Japan’s yen may finally rebound in 2027, but the US dollar could make it a bumpy ride",
+    "link": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2026-12-31 23:00"
+  },
+  {
+    "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+    "link": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 17:21"
+  },
+  {
+    "title": "Interview: Taiwan&rsquo;s chip research chief says international cooperation should prioritize results over rankings",
+    "link": "https://www.digitimes.com/news/a20261228PD229/taiwan-legal-development-nstc-talent.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 17:18"
+  },
+  {
+    "title": "What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?",
+    "link": "https://www.digitimes.com/news/a20261231VL209/taiwan-revenue-supply-chain-nvidia-growth.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 16:41"
+  },
+  {
+    "title": "Interview: AI boom may hold up in 2027, but the real test comes in 2028",
+    "link": "https://www.digitimes.com/news/a20261228PD233/nvidia-2027-taiwan-ceo-jensen-huang.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 16:17"
+  },
+  {
+    "title": "Why China's front-end equipment suppliers fell behind in 3Q26 as global demand surged",
+    "link": "https://www.digitimes.com/news/a20261231VL210/equipment-growth-revenue-demand-sales.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 16:10"
+  },
+  {
     "title": "From green advocacy to stargazing: Delta founder Bruce Cheng's legacy of giving back",
     "link": "https://www.digitimes.com/news/a20261231PD233/delta-electronics-chairman-taiwan-taipei-2026.html",
     "source": "Digitimes (Tech/Semicon)",
@@ -190,6 +262,30 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-31 02:59"
+  },
+  {
+    "title": "Xiaomi unveils Robotics-2 robot model, plans open-source release after 20-hour factory run",
+    "link": "https://www.digitimes.com/news/a20261231VL213/xiaomi-robot-data-training.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 02:53"
+  },
+  {
+    "title": "Shanghai aims to nearly triple AI computing capacity to 500 EFLOPS by 2030",
+    "link": "https://www.digitimes.com/news/a20261231VL205/shanghai-capacity-2030-chips-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 02:52"
+  },
+  {
+    "title": "China's chip, OLED and phone makers gain scale but still trail at the high end",
+    "link": "https://www.digitimes.com/news/a20261231PD213/apple-chips-samsung-2026-equipment.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 02:51"
   },
   {
     "title": "Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?",
@@ -4702,101 +4798,5 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-18 07:55"
-  },
-  {
-    "title": "Samsung reportedly ends three-year freeze on NAND test equipment as V9 shift gathers pace",
-    "link": "https://www.digitimes.com/news/a20261218VL224/samsung-equipment-nand-nand-flash-plant.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 07:51"
-  },
-  {
-    "title": "Intel reportedly offers Korean chipmakers design services without a foundry switch",
-    "link": "https://www.digitimes.com/news/a20261217VL217/design-intel-intel-foundry-chipmakers-manufacturing.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 07:50"
-  },
-  {
-    "title": "CATL sues Pentagon to overturn Chinese military designation",
-    "link": "https://www.digitimes.com/news/a20261218VL223/catl-military-lawsuit-business-alibaba.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 07:45"
-  },
-  {
-    "title": "Apple tightens China account switching with 90-day wait, phone verification",
-    "link": "https://www.digitimes.com/news/a20261218PD223/apple-region-mobile-phone-apps-switch.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 07:40"
-  },
-  {
-    "title": "US steps up auto protectionism as Congress approves 15-year ban that keeps Chinese cars out until 2042",
-    "link": "https://www.digitimes.com/news/a20261218PD229/ban-automakers-market-2026-security.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 07:30"
-  },
-  {
-    "title": "Vietnam opens advanced chip packaging lab to move beyond basic assembly",
-    "link": "https://www.digitimes.com/news/a20261218VL204/packaging-production-fc-bga-chips-testing.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 07:30"
-  },
-  {
-    "title": "Exclusive: Darwin Precisions brings manufacturing expertise to biotech as MicroDoctor Biomedical OOC shipments take off",
-    "link": "https://www.digitimes.com/news/a20261218PD224/healthcare-darwin-precisions-shipments-manufacturing-technology.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 07:20"
-  },
-  {
-    "title": "Hong Kong banking body, clearing agency briefly suspend websites amid cybersecurity worries",
-    "link": "https://www.scmp.com/business/banking-finance/article/3378593/hong-kong-banking-body-clearing-agency-briefly-suspend-websites-amid-cybersecurity-worries",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-18 07:00"
-  },
-  {
-    "title": "Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity",
-    "link": "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-18 07:00"
-  },
-  {
-    "title": "Vietnam’s top-funded tech companies in the last decade",
-    "link": "https://www.techinasia.com/visual-story/vietnams-topfunded-tech-companies-decade",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 07:00"
-  },
-  {
-    "title": "Nvidia's political storm puts Micron's custom-HBM ambitions to the test",
-    "link": "https://www.digitimes.com/news/a20261218VL218/micron-nvidia-chips-accelerator-hbm.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 06:54"
-  },
-  {
-    "title": "Hong Kong fund assets fall 2.3% despite US$4.7 billion in net inflows",
-    "link": "https://www.scmp.com/business/banking-finance/article/3378590/hong-kong-fund-assets-fall-23-despite-us47-billion-net-inflows",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-18 06:53"
   }
 ]
