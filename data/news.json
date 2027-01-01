@@ -1,5 +1,141 @@
 [
   {
+    "title": "Luxury rebound? Western brands face challenges from local peers, changing consumer habits",
+    "link": "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2027-01-01 10:00"
+  },
+  {
+    "title": "Meet the 80 top-funded startups and tech companies in Southeast Asia",
+    "link": "https://www.techinasia.com/top-funded-startups-tech-companies-southeast-asia",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2027-01-01 09:00"
+  },
+  {
+    "title": "Xiaomi president says industry expects memory prices to keep rising in 2027",
+    "link": "https://www.digitimes.com/news/a20261231PD231/xiaomi-2027-2026-chips-development.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2027-01-01 08:41"
+  },
+  {
+    "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says",
+    "link": "https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2027-01-01 08:41"
+  },
+  {
+    "title": "Beyond GPUs, AI's race for computing power opens a new battleground in connectivity",
+    "link": "https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2027-01-01 08:40"
+  },
+  {
+    "title": "SK Hynix targets memory cheaper than DRAM, faster than NAND",
+    "link": "https://www.digitimes.com/news/a20261231VL229/sk-hynix-dram-nand-technology-cost.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2027-01-01 08:40"
+  },
+  {
+    "title": "South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps",
+    "link": "https://www.digitimes.com/news/a20261230VL210/ai-chip-cuda-design-efficiency-hardware.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2027-01-01 08:39"
+  },
+  {
+    "title": "Taiwan's SMEs still use AI piecemeal as ministry reportedly plans tiered adoption",
+    "link": "https://www.digitimes.com/news/a20261231PD203/adoption-moea-data-digital-transformation-2026.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2027-01-01 08:39"
+  },
+  {
+    "title": "Analysis: AI's insatiable appetite for chips is creating a financial bottleneck the semiconductor industry cannot ignore",
+    "link": "https://www.digitimes.com/news/a20261230VL218/chips-financing-growth-2026-infrastructure.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2027-01-01 08:39"
+  },
+  {
+    "title": "Police place BYD Electronic executive in custody; firm says not related to business",
+    "link": "https://www.scmp.com/business/article/3380048/police-place-byd-electronic-executive-custody-firm-says-not-related-business",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2027-01-01 08:01"
+  },
+  {
+    "title": "50 rising startups in Southeast Asia",
+    "link": "https://www.techinasia.com/50-rising-startups-southeast-asia",
+    "source": "Tech in Asia",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2027-01-01 07:00"
+  },
+  {
+    "title": "Hong Kong expects more rate rises in 2027, cost of funding to get higher: analysts",
+    "link": "https://www.scmp.com/business/article/3380026/hong-kong-expects-more-rate-rises-2027-cost-funding-get-higher-analysts",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2027-01-01 06:30"
+  },
+  {
+    "title": "What are the 5 Hong Kong IPOs highly anticipated this year?",
+    "link": "https://www.scmp.com/business/banking-finance/article/3379981/what-are-5-hong-kong-ipos-highly-anticipated-year",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2027-01-01 05:11"
+  },
+  {
+    "title": "What’s the next step for Hong Kong as it grows into an offshore yuan hub?",
+    "link": "https://www.scmp.com/business/banking-finance/article/3380020/whats-next-step-hong-kong-it-grows-offshore-yuan-hub",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2027-01-01 05:00"
+  },
+  {
+    "title": "Singapore service businesses do not have a lead problem, they have a reply problem",
+    "link": "https://e27.co/singapore-service-businesses-do-not-have-a-lead-problem-they-have-a-reply-problem-20261224/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2027-01-01 03:00"
+  },
+  {
+    "title": "Rich Chinese expected to increase their investment in overseas assets: report",
+    "link": "https://www.scmp.com/business/money/money-news/article/3379772/rich-chinese-expected-increase-their-investment-overseas-assets-report",
+    "source": "SCMP - Economy",
+    "category": "Economy",
+    "region": "China/East Asia",
+    "published_at": "2027-01-01 02:00"
+  },
+  {
+    "title": "Brand safety in AI era: A 4-step strategy to avoid unsafe placements",
+    "link": "https://e27.co/brand-safety-in-ai-era-a-4-step-strategy-to-avoid-unsafe-placements-20261224/",
+    "source": "e27 (Startups)",
+    "category": "Technology",
+    "region": "Southeast Asia",
+    "published_at": "2027-01-01 02:00"
+  },
+  {
     "title": "Access is not progress and movement is not momentum, my two lessons from 2026",
     "link": "https://e27.co/access-is-not-progress-and-movement-is-not-momentum-my-two-lessons-from-2026-20261224/",
     "source": "e27 (Startups)",
@@ -278,6 +414,14 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-31 02:52"
+  },
+  {
+    "title": "Chinese wafer maker plans second 12-inch plant in six months as AI squeezes supply",
+    "link": "https://www.digitimes.com/news/a20261231VL207/tcl-12-inch-wafer-capacity-expansion.html",
+    "source": "Digitimes (Tech/Semicon)",
+    "category": "Technology",
+    "region": "East Asia",
+    "published_at": "2026-12-31 02:51"
   },
   {
     "title": "China's chip, OLED and phone makers gain scale but still trail at the high end",
@@ -4654,149 +4798,5 @@
     "category": "Technology",
     "region": "East Asia",
     "published_at": "2026-12-18 16:05"
-  },
-  {
-    "title": "Hong Kong luxury home rents rise 9% in third quarter, the second-fastest globally",
-    "link": "https://www.scmp.com/business/markets/article/3378652/hong-kong-luxury-home-rents-rise-9-third-quarter-second-fastest-globally",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-18 12:00"
-  },
-  {
-    "title": "AIIB plans record US$15 billion borrowing in 2027 as demand for loans grows",
-    "link": "https://www.scmp.com/business/banking-finance/article/3378620/aiib-plans-record-us15-billion-borrowing-2027-demand-loans-grows",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-18 11:00"
-  },
-  {
-    "title": "Mapping the noteworthy startups in China’s health sector",
-    "link": "https://www.techinasia.com/visual-story/mapping-chinas-prominent-health-startups",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 11:00"
-  },
-  {
-    "title": "LionsBot lands US$84.4M from Freudenberg to turn cleaning robots into a physical AI play",
-    "link": "https://e27.co/lionsbot-lands-us84-4m-from-freudenberg-to-turn-cleaning-robots-into-a-physical-ai-play-20261218/",
-    "source": "e27 (Startups)",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 10:09"
-  },
-  {
-    "title": "VinFast launches e-motorcycle in Philippines from $1.2k",
-    "link": "https://www.techinasia.com/vinfast-opens-philippines-bookings-for-e-motorcycles",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 10:06"
-  },
-  {
-    "title": "BYD takes Jaguar Land Rover to British court, seeks to defend right to sell Ti7 SUV",
-    "link": "https://www.scmp.com/business/china-business/article/3378624/byd-takes-jaguar-land-rover-british-court-seeks-defend-right-sell-ti7-suv",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-18 10:00"
-  },
-  {
-    "title": "Singapore’s Instarem to shut consumer business in 2027",
-    "link": "https://www.techinasia.com/nium-taps-card-issuance-growth-en-route-2026-ipo",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 09:58"
-  },
-  {
-    "title": "China’s WeRide rolls out right-hand-drive robotaxi for SG, HK",
-    "link": "https://www.techinasia.com/grab-opens-southeast-asias-first-public-robotaxi-service",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 09:36"
-  },
-  {
-    "title": "Back to bidding: major Hong Kong developers eye Sha Tin plot as home market steadies",
-    "link": "https://www.scmp.com/business/companies/article/3378610/back-bidding-major-hong-kong-developers-eye-sha-tin-plot-home-market-steadies",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-18 09:01"
-  },
-  {
-    "title": "These are the most active investors in Singapore’s startups",
-    "link": "https://www.techinasia.com/active-investors-singapores-startups",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 09:00"
-  },
-  {
-    "title": "Huawei targets 2 million AI chip shipments in 2027",
-    "link": "https://www.techinasia.com/huawei-boosts-kirin-chip-investment-with-new-mate-90",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 08:58"
-  },
-  {
-    "title": "WorldFirst launches cross-border account for Malaysian SMEs",
-    "link": "https://www.techinasia.com/ant-internationals-payments-bet-ai-agents",
-    "source": "Tech in Asia",
-    "category": "Technology",
-    "region": "Southeast Asia",
-    "published_at": "2026-12-18 08:52"
-  },
-  {
-    "title": "Micron says it has no strategic memory deals with China-based customers",
-    "link": "https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 08:43"
-  },
-  {
-    "title": "Kioxia to acquire Toshiba's Philippine SSD assembly business as AI drives enterprise demand",
-    "link": "https://www.digitimes.com/news/a20261218PD238/kioxia-ssd-toshiba-nand-business.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 08:20"
-  },
-  {
-    "title": "China maps out humanoid robot standards system, targeting 100 key standards by 2028",
-    "link": "https://www.digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 08:20"
-  },
-  {
-    "title": "Column: Why semiconductor materials can't be replaced overnight",
-    "link": "https://www.digitimes.com/news/a20261218PD209/materials-eu.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 08:02"
-  },
-  {
-    "title": "From bullish bets to brutal losses: 5 figures that caught investors’ eyes",
-    "link": "https://www.scmp.com/business/markets/article/3378598/bullish-bets-brutal-losses-5-figures-caught-investors-eyes",
-    "source": "SCMP - Economy",
-    "category": "Economy",
-    "region": "China/East Asia",
-    "published_at": "2026-12-18 07:58"
-  },
-  {
-    "title": "JX Advanced Metals to expand InP substrate capacity tenfold",
-    "link": "https://www.digitimes.com/news/a20261217VL222/inp-capacity-substrate-investment-production.html",
-    "source": "Digitimes (Tech/Semicon)",
-    "category": "Technology",
-    "region": "East Asia",
-    "published_at": "2026-12-18 07:55"
   }
 ]
